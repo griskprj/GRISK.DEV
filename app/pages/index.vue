@@ -92,24 +92,33 @@ const projects = [
       </div>
     </header>
 
-    <section class="container-shell pb-28 pt-24 md:pb-40 md:pt-36">
+    <section class="container-shell pb-24 pt-24 md:pb-32 md:pt-36">
       <p class="eyebrow mb-10 text-muted md:mb-14">WEB DEVELOPMENT &nbsp; / &nbsp; MARKETPLACE DESIGN</p>
 
       <h1 class="display-heading max-w-[1120px]">
-        Делаю цифровое
-        <span class="block text-[#92928b]">понятным.</span>
+        Сайты и визуал
+        <span class="block text-[#92928b]">для бизнеса.</span>
       </h1>
 
-      <div class="mt-12 max-w-[560px] border-t hairline pt-6 md:mt-16">
-        <p class="text-[16px] leading-[1.75] text-muted md:text-[17px]">
-          Разрабатываю сайты и создаю визуальный контент для бизнеса.
-        </p>
-        <a href="#projects" class="group mt-7 inline-flex items-center gap-3 text-[13px] font-medium">
-          Смотреть проекты
-          <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#b7f36b] transition-transform group-hover:translate-x-1 group-hover:translate-y-1">
-            <ArrowDownRight :size="18" :stroke-width="1.6" />
-          </span>
-        </a>
+      <div class="mt-12 grid gap-8 border-t hairline pt-6 md:mt-16 md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
+        <div class="max-w-[590px]">
+          <p class="text-[16px] leading-[1.75] text-muted md:text-[18px]">
+            Разрабатываю сайты на Nuxt и создаю инфографику для товаров на Ozon и Wildberries. От структуры и визуальной идеи до готового результата.
+          </p>
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="group inline-flex items-center gap-3 rounded-full bg-[#171717] px-5 py-3.5 text-[13px] font-medium text-white transition-transform hover:translate-y-[-2px]">
+              Смотреть проекты <ArrowDownRight :size="16" :stroke-width="1.6" />
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-full border hairline px-5 py-3.5 text-[13px] font-medium transition-colors hover:border-[#171717]">
+              Обсудить задачу <MoveUpRight :size="14" />
+            </a>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-x-6 gap-y-3 text-[11px] text-muted md:justify-end">
+          <span>Nuxt / Vue</span>
+          <span>Figma</span>
+          <span>Ozon / WB</span>
+        </div>
       </div>
     </section>
 
@@ -160,6 +169,9 @@ const projects = [
       <div class="mb-12 md:mb-16">
         <p class="eyebrow mb-5 text-muted">02 / Проекты</p>
         <h2 class="section-heading">Примеры работ<span class="text-muted">.</span></h2>
+        <p class="mt-5 max-w-[560px] text-[14px] leading-[1.75] text-muted md:text-[15px]">
+          Здесь — собственный цифровой продукт и примеры визуальной работы. Каждый проект открывается отдельной страницей с деталями.
+        </p>
       </div>
 
       <div class="grid gap-x-6 gap-y-14 md:grid-cols-2 md:gap-y-16">
