@@ -35,26 +35,18 @@ useSeoMeta({
         </div>
       </div>
 
-      <div class="relative mt-16 overflow-hidden rounded-[4px] bg-[#101014] p-6 text-white md:mt-24 md:p-12">
-        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_45%,rgba(124,82,255,0.28),transparent_42%)]" />
-        <div class="relative flex min-h-[300px] flex-col justify-between md:min-h-[470px]">
-          <div class="flex items-center justify-between">
-            <span class="text-[20px] font-semibold tracking-[-0.07em]">Moto<span class="text-[#9b7aff]">Bind</span></span>
-            <span class="eyebrow text-white/45">YOUR MOTORCYCLE. YOUR CONTROL.</span>
-          </div>
-          <div>
-            <p class="eyebrow mb-5 text-[#a58bff]">МОТОЦИКЛЬНАЯ ПЛАТФОРМА</p>
-            <p class="max-w-[850px] text-[clamp(2.5rem,7vw,6.5rem)] font-semibold uppercase leading-[0.88] tracking-[-0.075em]">
-              Твой мотоцикл.<br /><span class="text-white/35">Под твоим</span><br />контролем.
-            </p>
-          </div>
-          <div class="flex items-center justify-between border-t border-white/15 pt-5 text-[10px] uppercase tracking-[0.16em] text-white/45">
-            <span>Уход · История · Знания</span>
-            <span>motobind.ru</span>
-          </div>
-        </div>
-      </div>
-      <p class="mt-4 text-[11px] text-muted">Визуальная обложка кейса. Скриншоты реального интерфейса будут добавлены отдельными блоками.</p>
+      <figure class="mt-16 overflow-hidden rounded-[4px] bg-[#101014] md:mt-24">
+        <img
+          src="/images/projects/motobind/landing.webp"
+          alt="Главная страница MotoBind"
+          class="block h-auto w-full"
+          fetchpriority="high"
+        />
+        <figcaption class="flex flex-col justify-between gap-2 px-5 py-4 text-[11px] text-white/55 sm:flex-row sm:items-center md:px-8">
+          <span>Главная страница MotoBind</span>
+          <span>Реальный интерфейс продукта</span>
+        </figcaption>
+      </figure>
     </section>
 
     <section class="border-y hairline">
@@ -88,9 +80,54 @@ useSeoMeta({
       </div>
     </section>
 
+    <section class="container-shell py-20 md:py-28">
+      <div class="mb-12 grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end md:gap-20">
+        <div>
+          <p class="eyebrow mb-5 text-muted">02 / Интерфейс</p>
+          <h2 class="section-heading">Продукт в деталях<span class="text-muted">.</span></h2>
+        </div>
+        <p class="max-w-[560px] text-[15px] leading-[1.8] text-muted">
+          Основные разделы MotoBind: личный гараж, база технических руководств и обучающие материалы. Это не макеты — на изображениях показан интерфейс работающего продукта.
+        </p>
+      </div>
+
+      <div class="space-y-12 md:space-y-16">
+        <figure>
+          <div class="overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+            <img src="/images/projects/motobind/garage.webp" alt="Личный гараж MotoBind с информацией о мотоцикле и ближайших работах" class="block h-auto w-full" loading="lazy" />
+          </div>
+          <figcaption class="flex flex-col gap-2 pt-4 sm:flex-row sm:items-baseline sm:justify-between">
+            <span class="text-[17px] font-medium tracking-[-0.04em]">Личный гараж и обслуживание</span>
+            <span class="text-[12px] text-muted">Пробег · История работ · Напоминания</span>
+          </figcaption>
+        </figure>
+
+        <div class="grid gap-8 md:grid-cols-2 md:gap-6">
+          <figure>
+            <div class="overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+              <img src="/images/projects/motobind/manuals.webp" alt="Раздел технических мануалов MotoBind" class="block h-auto w-full" loading="lazy" />
+            </div>
+            <figcaption class="pt-4">
+              <span class="text-[17px] font-medium tracking-[-0.04em]">База мануалов</span>
+              <p class="mt-1 text-[12px] text-muted">Руководства по обслуживанию и ремонту</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+              <img src="/images/projects/motobind/learning.webp" alt="Обучающая статья в MotoBind" class="block h-auto w-full" loading="lazy" />
+            </div>
+            <figcaption class="pt-4">
+              <span class="text-[17px] font-medium tracking-[-0.04em]">Обучающие материалы</span>
+              <p class="mt-1 text-[12px] text-muted">Статьи и технические знания для мотоциклистов</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="bg-[#eaeae4]">
       <div class="container-shell py-20 md:py-28">
-        <p class="eyebrow mb-5 text-muted">02 / Возможности</p>
+        <p class="eyebrow mb-5 text-muted">03 / Возможности</p>
         <h2 class="section-heading mb-12">Что умеет MotoBind<span class="text-muted">.</span></h2>
         <div class="grid gap-px bg-[#d3d3cc] md:grid-cols-2">
           <article class="bg-[#eaeae4] p-7 md:p-10">
@@ -120,7 +157,7 @@ useSeoMeta({
     <section class="container-shell py-20 md:py-28">
       <div class="grid gap-10 md:grid-cols-[0.8fr_1.2fr] md:gap-20">
         <div>
-          <p class="eyebrow mb-5 text-muted">03 / Реализация</p>
+          <p class="eyebrow mb-5 text-muted">04 / Реализация</p>
           <h2 class="section-heading">От идеи до работающего продукта.</h2>
         </div>
         <div class="max-w-[650px]">
