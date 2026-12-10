@@ -113,7 +113,7 @@ useSeoMeta({
             </figcaption>
           </figure>
           <figure>
-            <div class="aspect-[4/3] overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+            <div class="aspect-[16/9] overflow-hidden rounded-[4px] border hairline bg-[#111216]">
               <img src="/images/projects/motobind/learning.webp" alt="Обучающая статья в MotoBind" class="block h-full w-full object-contain" loading="lazy" />
             </div>
             <figcaption class="pt-4">
