@@ -34,9 +34,19 @@ const projects = [
     description: 'Полноценная платформа для управления мотоциклом, обслуживания и технических знаний.',
     label: 'Собственный продукт',
     href: '/projects/motobind',
+    image: '/images/projects/motobind/landing.webp',
   },
   {
     number: '02',
+    category: 'MARKETPLACE DESIGN / INFOGRAPHICS',
+    title: 'Карточки товара',
+    description: 'Серия инфографики для прозрачной двусторонней клейкой ленты.',
+    label: 'Дизайн маркетплейса',
+    href: '/projects/marketplace',
+    image: '/images/projects/marketplace/tape-01.webp',
+  },
+  {
+    number: '04',
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Автосервис',
     description: 'Концепция сайта для современной автомобильной мастерской.',
@@ -50,7 +60,7 @@ const projects = [
     label: 'Концепт сайта',
   },
   {
-    number: '04',
+    number: '05',
     category: 'MARKETPLACE DESIGN',
     title: 'Мотоэкипировка',
     description: 'Инфографика товара с акцентом на детали и характеристики.',
@@ -161,7 +171,7 @@ const projects = [
             :class="index === 0 ? 'md:col-span-2' : ''"
           >
             <div class="relative aspect-[2.15/1] overflow-hidden bg-[#101014]">
-              <img src="/images/projects/motobind/landing.webp" alt="Главная страница MotoBind" class="block h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.015]" />
+              <img :src="project.image" :alt="project.title" class="block h-full w-full transition-transform duration-500 group-hover:scale-[1.015]" :class="index === 0 ? 'object-cover object-top' : 'object-contain p-3'" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" />
               <span class="absolute bottom-5 left-5 rounded-full border border-white/25 bg-black/45 px-3 py-2 text-[10px] text-white backdrop-blur-sm">{{ project.label }}</span>
               <span class="absolute right-5 top-5 text-[11px] tabular-nums text-white/80">{{ project.number }}</span>
