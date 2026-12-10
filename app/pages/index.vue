@@ -29,20 +29,28 @@ const services = [
 const projects = [
   {
     number: '01',
+    category: 'PRODUCT DEVELOPMENT / FULLSTACK',
+    title: 'MotoBind',
+    description: 'Полноценная платформа для управления мотоциклом, обслуживания и технических знаний.',
+    label: 'Собственный продукт',
+    href: '/projects/motobind',
+  },
+  {
+    number: '02',
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Автосервис',
     description: 'Концепция сайта для современной автомобильной мастерской.',
     label: 'Концепт сайта',
   },
   {
-    number: '02',
+    number: '03',
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Строительная компания',
     description: 'Цифровая презентация услуг и реализованных проектов.',
     label: 'Концепт сайта',
   },
   {
-    number: '03',
+    number: '04',
     category: 'MARKETPLACE DESIGN',
     title: 'Мотоэкипировка',
     description: 'Инфографика товара с акцентом на детали и характеристики.',
@@ -145,10 +153,12 @@ const projects = [
       </div>
 
       <div class="grid gap-x-6 gap-y-14 md:grid-cols-2 md:gap-y-16">
-        <article
+        <component
+          :is="project.href ? 'NuxtLink' : 'article'"
           v-for="(project, index) in projects"
           :key="project.number"
-          class="project-card group min-w-0"
+          :to="project.href"
+          class="project-card group min-w-0 block"
           :class="index === 0 ? 'md:col-span-2' : ''"
         >
           <div
@@ -185,10 +195,10 @@ const projects = [
               <ArrowUpRight :size="16" :stroke-width="1.5" />
             </span>
           </div>
-        </article>
+        </component>
       </div>
       <p class="mt-14 border-t hairline pt-5 text-[11px] leading-relaxed text-muted">
-        Представленные работы — концепты для демонстрации подхода и возможностей.
+        MotoBind — мой собственный продукт. Остальные примеры — концепты для демонстрации подхода и возможностей.
       </p>
     </section>
 
