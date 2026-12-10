@@ -56,7 +56,7 @@ const projects = [
     <header class="container-shell">
       <div class="flex min-h-[88px] items-center justify-between border-b hairline">
         <a href="#" class="text-[22px] font-semibold tracking-[-0.08em]" aria-label="GRISK.DEV — на главную">
-          GRISK.DEV<span class="text-[#92928b]">®</span>
+          GRISK.DEV
         </a>
 
         <nav class="hidden items-center gap-9 text-[13px] text-muted md:flex" aria-label="Основная навигация">
@@ -75,42 +75,22 @@ const projects = [
     </header>
 
     <section class="container-shell pb-28 pt-24 md:pb-40 md:pt-36">
-      <div class="mb-10 flex flex-wrap items-center justify-between gap-4 md:mb-14">
-        <div class="flex items-center gap-3">
-          <span class="h-2 w-2 rounded-full bg-[#9bdc55]" />
-          <p class="eyebrow text-muted">Независимая digital-практика</p>
-        </div>
-        <p class="eyebrow text-muted">WEB DEVELOPMENT &nbsp; / &nbsp; MARKETPLACE DESIGN</p>
-      </div>
+      <p class="eyebrow mb-10 text-muted md:mb-14">WEB DEVELOPMENT &nbsp; / &nbsp; MARKETPLACE DESIGN</p>
 
       <h1 class="display-heading max-w-[1120px]">
         Делаю цифровое
         <span class="block text-[#92928b]">понятным.</span>
       </h1>
 
-      <div class="mt-14 grid gap-8 border-t hairline pt-7 md:mt-20 md:grid-cols-[1fr_minmax(260px,420px)] md:items-end md:gap-12">
-        <div class="flex flex-wrap items-center gap-x-8 gap-y-3 text-[12px] text-muted">
-          <span>01 — Сайты для бизнеса</span>
-          <span>02 — Дизайн карточек товаров</span>
-        </div>
-
-        <div class="max-w-[420px]">
-          <p class="text-[16px] leading-[1.75] text-muted md:text-[17px]">
-            Разрабатываю сайты и создаю визуальный контент для компаний, которым важно уверенно выглядеть в интернете.
-          </p>
-          <a href="#projects" class="group mt-7 inline-flex items-center gap-3 text-[13px] font-medium">
-            Смотреть проекты
-            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#b7f36b] transition-transform group-hover:translate-x-1 group-hover:translate-y-1">
-              <ArrowDownRight :size="18" :stroke-width="1.6" />
-            </span>
-          </a>
-        </div>
-      </div>
-
-      <div class="mt-20 flex items-center justify-between border-t hairline pt-5 md:mt-28">
-        <p class="eyebrow text-muted">Независимая практика · 2026</p>
-        <a href="#services" class="eyebrow inline-flex items-center gap-2 text-muted transition-colors hover:text-black">
-          Изучить услуги <ArrowDownRight :size="14" />
+      <div class="mt-12 max-w-[560px] border-t hairline pt-6 md:mt-16">
+        <p class="text-[16px] leading-[1.75] text-muted md:text-[17px]">
+          Разрабатываю сайты и создаю визуальный контент для бизнеса.
+        </p>
+        <a href="#projects" class="group mt-7 inline-flex items-center gap-3 text-[13px] font-medium">
+          Смотреть проекты
+          <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#b7f36b] transition-transform group-hover:translate-x-1 group-hover:translate-y-1">
+            <ArrowDownRight :size="18" :stroke-width="1.6" />
+          </span>
         </a>
       </div>
     </section>
@@ -153,10 +133,10 @@ const projects = [
     <section id="projects" class="container-shell py-20 md:py-28">
       <div class="mb-12 flex items-end justify-between gap-6 md:mb-16">
         <div>
-          <p class="eyebrow mb-5 text-muted">02 / Избранные проекты</p>
-          <h2 class="section-heading">Выбранные<br />работы<span class="text-muted">.</span></h2>
+          <p class="eyebrow mb-5 text-muted">02 / Проекты</p>
+          <h2 class="section-heading">Проекты<span class="text-muted">.</span></h2>
         </div>
-        <span class="eyebrow hidden text-muted md:block">Концепты и учебные проекты · 2026</span>
+        <span class="eyebrow hidden text-muted md:block">Концепты проектов · 2026</span>
       </div>
 
       <div class="grid gap-x-6 gap-y-12 md:grid-cols-2">
@@ -240,7 +220,7 @@ const projects = [
       </div>
 
       <div class="flex flex-col justify-between gap-5 pt-6 text-[11px] text-muted md:flex-row md:items-center">
-        <a href="#" class="text-[18px] font-semibold tracking-[-0.075em] text-[#171717]">GRISK.DEV®</a>
+        <a href="#" class="text-[18px] font-semibold tracking-[-0.075em] text-[#171717]">GRISK.DEV</a>
         <p>Independent digital practice · 2026</p>
         <p>© {{ new Date().getFullYear() }} GRISK.DEV. Все права защищены.</p>
       </div>
