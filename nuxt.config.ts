@@ -1,8 +1,10 @@
+import tailwindcss from '@tailwindcss/vite'
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
 
-  // This portfolio is shipped as a static SPA.
+  // Static SPA: deploy the generated files without a Node server.
   ssr: false,
 
   devtools: { enabled: false },
@@ -26,6 +28,6 @@ export default defineNuxtConfig({
   },
 
   vite: {
-    plugins: [],
+    plugins: [tailwindcss()],
   },
 })
