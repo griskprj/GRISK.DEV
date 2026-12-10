@@ -195,21 +195,21 @@ const projects = [
     <section id="about" class="bg-[#eaeae4]">
       <div class="container-shell grid gap-10 py-20 md:grid-cols-[1fr_1.1fr] md:gap-20 md:py-28">
         <div>
-          <p class="eyebrow mb-5 text-muted">03 / Подход</p>
-          <h2 class="section-heading">Меньше<br />шума.<br /><span class="text-muted">Больше смысла.</span></h2>
+          <p class="eyebrow mb-5 text-muted">03 / Обо мне</p>
+          <h2 class="section-heading">Разработка<br />с пониманием<br /><span class="text-muted">задачи.</span></h2>
         </div>
         <div class="flex flex-col justify-between gap-10">
-          <p class="max-w-[540px] text-[18px] leading-[1.65] tracking-[-0.025em] md:text-[22px]">
-            Хороший дизайн начинается не с эффектов, а с понимания задачи. Я стараюсь делать цифровые продукты понятными, аккуратными и удобными в использовании.
+          <p class="max-w-[560px] text-[18px] leading-[1.65] tracking-[-0.025em] md:text-[22px]">
+            Я веб-разработчик. Создаю сайты для бизнеса и визуально оформляю товары для маркетплейсов. Совмещаю техническую сторону и дизайн, чтобы результат был не только аккуратным, но и удобным для людей.
           </p>
           <div class="grid grid-cols-2 gap-6 border-t border-[#d3d3cc] pt-6">
             <div>
-              <p class="eyebrow mb-3 text-muted">01 / Внимание</p>
-              <p class="text-[13px] leading-relaxed">К деталям, структуре и визуальному ритму.</p>
+              <p class="eyebrow mb-3 text-muted">01 / По делу</p>
+              <p class="text-[13px] leading-relaxed">Сначала разбираюсь в задаче, затем предлагаю подходящее решение.</p>
             </div>
             <div>
-              <p class="eyebrow mb-3 text-muted">02 / Практичность</p>
-              <p class="text-[13px] leading-relaxed">Решения должны работать на реальные задачи бизнеса.</p>
+              <p class="eyebrow mb-3 text-muted">02 / Внимательно</p>
+              <p class="text-[13px] leading-relaxed">Продумываю структуру, детали и то, как всё будет работать на практике.</p>
             </div>
           </div>
         </div>
