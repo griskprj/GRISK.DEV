@@ -32,8 +32,6 @@ const projects = [
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Автосервис',
     description: 'Концепция сайта для современной автомобильной мастерской.',
-    type: 'web',
-    visual: 'garage',
     label: 'Концепт сайта',
   },
   {
@@ -41,8 +39,6 @@ const projects = [
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Строительная компания',
     description: 'Цифровая презентация услуг и реализованных проектов.',
-    type: 'web',
-    visual: 'architecture',
     label: 'Концепт сайта',
   },
   {
@@ -50,8 +46,6 @@ const projects = [
     category: 'MARKETPLACE DESIGN',
     title: 'Мотоэкипировка',
     description: 'Инфографика товара с акцентом на детали и характеристики.',
-    type: 'design',
-    visual: 'moto',
     label: 'Концепт карточки',
   },
 ]
@@ -157,48 +151,20 @@ const projects = [
           :class="index === 0 ? 'md:col-span-2' : ''"
         >
           <div
-            class="relative aspect-[4/3] overflow-hidden bg-[#e8e8e2]"
+            class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3]"
             :class="index === 0 ? 'md:aspect-[2.05/1]' : ''"
           >
-            <div v-if="project.visual === 'garage'" class="absolute inset-0 bg-[#242724]">
-              <div class="absolute inset-0 opacity-60" style="background: radial-gradient(ellipse at 70% 45%, #788078 0%, transparent 42%), linear-gradient(115deg, #171a18 10%, #3b403b 55%, #1d211e 100%)" />
-              <div class="absolute bottom-[12%] left-[8%] right-[8%] h-[28%] border-t border-white/20 bg-black/20" />
-              <div class="absolute bottom-[16%] left-[22%] h-[20%] w-[52%] rounded-t-[45%] border border-white/20 bg-[#333a35] shadow-2xl" />
-              <div class="absolute left-[12%] top-[12%] text-white">
-                <p class="eyebrow text-white/55">AUTOMOTIVE CARE / 01</p>
-                <p class="mt-4 text-4xl font-medium tracking-[-0.07em] md:text-6xl">FORMA<span class="text-[#b7f36b]">.</span></p>
-              </div>
-              <p class="absolute bottom-[8%] right-[8%] text-[10px] tracking-[0.18em] text-white/55">SERVICE · DETAILING · CARE</p>
+            <div class="absolute inset-5 border border-[#d5d5ce] md:inset-8" />
+            <div class="relative text-center">
+              <p class="eyebrow mb-3 text-[#777772]">{{ project.category }}</p>
+              <p class="text-2xl font-medium tracking-[-0.06em] text-[#aaa9a1] md:text-4xl">
+                {{ project.title }}
+              </p>
+              <p class="mt-3 text-[10px] uppercase tracking-[0.16em] text-[#92928b]">
+                Изображение проекта появится здесь
+              </p>
             </div>
-
-            <div v-else-if="project.visual === 'architecture'" class="absolute inset-0 bg-[#d9d9d1]">
-              <div class="absolute inset-0" style="background: linear-gradient(135deg, #eeeee7 0%, #c4c6bc 100%)" />
-              <div class="absolute bottom-0 right-[12%] top-[12%] w-[45%] bg-[#979e91]">
-                <div class="absolute inset-y-0 left-[14%] w-px bg-white/40" />
-                <div class="absolute inset-y-0 right-[14%] w-px bg-white/40" />
-                <div class="absolute inset-x-0 top-[30%] h-px bg-white/40" />
-              </div>
-              <div class="absolute bottom-0 left-[8%] h-[60%] w-[30%] bg-[#f5f5f0] shadow-xl">
-                <div class="absolute inset-x-0 top-[25%] h-px bg-[#c4c6bc]" />
-                <div class="absolute inset-x-0 top-[55%] h-px bg-[#c4c6bc]" />
-              </div>
-              <div class="absolute left-[8%] top-[10%]">
-                <p class="eyebrow text-[#686d64]">BUILDING / SPACES</p>
-                <p class="mt-4 text-4xl font-medium tracking-[-0.08em] text-[#22251f] md:text-5xl">FORMA<br />BUILD</p>
-              </div>
-            </div>
-
-            <div v-else class="absolute inset-0 bg-[#e2ded6]">
-              <div class="absolute inset-0" style="background: radial-gradient(circle at 50% 45%, #f7f5ef 0%, #d7d0c4 78%)" />
-              <div class="absolute left-[28%] top-[18%] h-[64%] w-[44%] rotate-[-9deg] rounded-[30%_30%_18%_18%] border border-[#4c4a43]/30 bg-[#292d2b] shadow-2xl">
-                <div class="absolute inset-x-[12%] top-[12%] h-[27%] rounded-[35%] border border-white/20 bg-[#454b46]" />
-                <div class="absolute bottom-[13%] left-[16%] right-[16%] h-[18%] rounded-md border border-white/15 bg-[#1a1c1b]" />
-              </div>
-              <p class="absolute left-[8%] top-[9%] eyebrow text-[#646159]">RIDE EQUIPMENT / 03</p>
-              <p class="absolute bottom-[9%] left-[8%] text-2xl font-medium tracking-[-0.06em] text-[#24241f]">MOVE LIGHT.</p>
-            </div>
-
-            <span class="absolute bottom-4 left-4 rounded-full bg-white/85 px-3 py-1.5 text-[10px] text-[#242424] backdrop-blur">
+            <span class="absolute bottom-4 left-4 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-1.5 text-[10px] text-[#55554f]">
               {{ project.label }}
             </span>
           </div>
@@ -250,7 +216,8 @@ const projects = [
           href="https://t.me/"
           target="_blank"
           rel="noopener noreferrer"
-          class="mt-10 inline-flex items-center gap-3 rounded-full bg-[#171717] px-6 py-4 text-[13px] font-medium text-white transition-transform hover:translate-y-[-2px]"
+          class="mt-10 inline-flex items-center gap-3 rounded-full bg-[#171717] px-6 py-4 text-[13px] font-medium transition-transform hover:translate-y-[-2px]"
+          style="color: #ffffff;"
         >
           Написать в Telegram <MoveUpRight :size="16" />
         </a>
