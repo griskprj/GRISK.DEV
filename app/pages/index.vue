@@ -96,32 +96,40 @@ const projects = [
     </section>
 
     <section id="services" class="border-y hairline">
-      <div class="container-shell py-20 md:py-28">
-        <div class="mb-12 flex items-end justify-between gap-6 md:mb-16">
-          <div>
-            <p class="eyebrow mb-5 text-muted">01 / Чем могу помочь</p>
-            <h2 class="section-heading">Услуги<span class="text-muted">.</span></h2>
-          </div>
-          <p class="hidden max-w-[250px] text-[13px] leading-relaxed text-muted md:block">
-            Два направления, объединённые вниманием к деталям и задачам бизнеса.
-          </p>
+      <div class="container-shell py-24 md:py-32">
+        <div class="mb-12 md:mb-16">
+          <p class="eyebrow mb-5 text-muted">01 / Услуги</p>
+          <h2 class="section-heading">Чем могу помочь<span class="text-muted">.</span></h2>
         </div>
 
-        <div class="grid border-t hairline md:grid-cols-2">
+        <div class="grid gap-4 md:grid-cols-2 md:gap-5">
           <article
-            v-for="(service, index) in services"
+            v-for="service in services"
             :key="service.number"
-            class="group border-b hairline py-8 md:py-10"
-            :class="index === 0 ? 'md:border-r md:pr-10' : 'md:pl-10'"
+            class="group flex min-h-[360px] flex-col border hairline bg-[#f8f8f5] p-7 transition-colors duration-300 hover:bg-white md:min-h-[410px] md:p-10"
           >
-            <div class="mb-12 flex items-center justify-between">
+            <div class="flex items-center justify-between">
               <span class="eyebrow text-muted">{{ service.number }} / SERVICE</span>
-              <ArrowUpRight :size="20" :stroke-width="1.4" class="text-muted transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+              <span class="flex h-10 w-10 items-center justify-center rounded-full border hairline transition-all duration-300 group-hover:border-[#171717] group-hover:bg-[#171717] group-hover:text-white">
+                <ArrowUpRight :size="18" :stroke-width="1.5" />
+              </span>
             </div>
-            <h3 class="mb-4 text-[clamp(1.8rem,3vw,2.7rem)] font-medium tracking-[-0.06em]">{{ service.title }}</h3>
-            <p class="mb-8 max-w-[420px] text-[14px] leading-[1.7] text-muted">{{ service.description }}</p>
-            <div class="flex flex-wrap gap-2">
-              <span v-for="tag in service.tags" :key="tag" class="rounded-full border hairline px-3 py-1.5 text-[11px] text-muted">
+
+            <div class="mt-16 md:mt-20">
+              <h3 class="max-w-[440px] text-[clamp(2rem,3.4vw,3.25rem)] font-medium leading-[1.02] tracking-[-0.07em]">
+                {{ service.title }}
+              </h3>
+              <p class="mt-5 max-w-[430px] text-[14px] leading-[1.75] text-muted md:text-[15px]">
+                {{ service.description }}
+              </p>
+            </div>
+
+            <div class="mt-auto flex flex-wrap gap-2 pt-10">
+              <span
+                v-for="tag in service.tags"
+                :key="tag"
+                class="rounded-full border hairline px-3 py-2 text-[11px] text-muted"
+              >
                 {{ tag }}
               </span>
             </div>
@@ -221,7 +229,7 @@ const projects = [
 
       <div class="flex flex-col justify-between gap-5 pt-6 text-[11px] text-muted md:flex-row md:items-center">
         <a href="#" class="text-[18px] font-semibold tracking-[-0.075em] text-[#171717]">GRISK.DEV</a>
-        <p>Independent digital practice · 2026</p>
+        <p>Сайты и дизайн для бизнеса</p>
         <p>© {{ new Date().getFullYear() }} GRISK.DEV. Все права защищены.</p>
       </div>
     </footer>
