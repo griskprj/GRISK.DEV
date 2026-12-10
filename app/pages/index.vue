@@ -51,6 +51,7 @@ const projects = [
     title: 'Автосервис',
     description: 'Концепция сайта для современной автомобильной мастерской.',
     label: 'Концепт сайта',
+    href: '/projects/autoservice',
   },
   {
     number: '04',
@@ -185,7 +186,11 @@ const projects = [
             :class="index === 0 ? 'md:col-span-2' : ''"
           >
             <div class="relative aspect-[2.15/1] overflow-hidden bg-[#101014]">
-              <img :src="project.image" :alt="project.title" class="block h-full w-full transition-transform duration-500 group-hover:scale-[1.015]" :class="index === 0 ? 'object-cover object-top' : 'object-contain p-3'" />
+              <img v-if="project.image" :src="project.image" :alt="project.title" class="block h-full w-full transition-transform duration-500 group-hover:scale-[1.015]" :class="index === 0 ? 'object-cover object-top' : 'object-contain p-3'" />
+              <div v-else class="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_45%,rgba(215,75,43,0.28),transparent_42%),linear-gradient(135deg,#242629,#101113)] transition-transform duration-500 group-hover:scale-[1.015]">
+                <span class="absolute right-8 top-1/2 -translate-y-1/2 text-[clamp(5rem,16vw,13rem)] font-black leading-none tracking-[-0.12em] text-white/[0.08]">27</span>
+                <span class="absolute bottom-8 left-8 text-[clamp(2rem,5vw,4.5rem)] font-semibold leading-none tracking-[-0.09em] text-white">GARAGE <span class="text-[#ef684b]">27.</span></span>
+              </div>
               <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" />
               <span class="absolute bottom-5 left-5 rounded-full border border-white/25 bg-black/45 px-3 py-2 text-[10px] text-white backdrop-blur-sm">{{ project.label }}</span>
               <span class="absolute right-5 top-5 text-[11px] tabular-nums text-white/80">{{ project.number }}</span>
