@@ -106,7 +106,7 @@ const projects = [
             Разрабатываю сайты на Nuxt и создаю инфографику для товаров на Ozon и Wildberries. От структуры и визуальной идеи до готового результата.
           </p>
           <div class="mt-7 flex flex-wrap items-center gap-3">
-            <a href="#projects" class="group inline-flex items-center gap-3 rounded-full bg-[#171717] px-5 py-3.5 text-[13px] font-medium text-white transition-transform hover:translate-y-[-2px]">
+            <a href="#projects" class="group inline-flex items-center gap-3 rounded-full bg-[#171717] px-5 py-3.5 text-[13px] font-medium transition-transform hover:translate-y-[-2px]" style="color: #ffffff !important;">
               Смотреть проекты <ArrowDownRight :size="16" :stroke-width="1.6" />
             </a>
             <a href="#contact" class="inline-flex items-center gap-2 rounded-full border hairline px-5 py-3.5 text-[13px] font-medium transition-colors hover:border-[#171717]">
@@ -265,21 +265,36 @@ const projects = [
           Есть задача?<br />
           <span class="text-muted">Давайте обсудим.</span>
         </h2>
-        <a
-          href="https://t.me/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mt-10 inline-flex items-center gap-3 rounded-full bg-[#171717] px-6 py-4 text-[13px] font-medium transition-transform hover:translate-y-[-2px]"
-          style="color: #ffffff;"
-        >
-          Написать в Telegram <MoveUpRight :size="16" />
-        </a>
+        <div class="mt-10 flex flex-wrap gap-3">
+          <a
+            href="https://t.me/griskyy"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-3 rounded-full bg-[#171717] px-6 py-4 text-[13px] font-medium transition-transform hover:translate-y-[-2px]"
+            style="color: #ffffff !important;"
+          >
+            Написать в Telegram <MoveUpRight :size="16" />
+          </a>
+          <a
+            href="mailto:griskyy@yandex.ru"
+            class="inline-flex items-center gap-2 rounded-full border hairline px-6 py-4 text-[13px] font-medium transition-colors hover:border-[#171717]"
+          >
+            Написать на почту
+          </a>
+        </div>
       </div>
 
-      <div class="flex flex-col justify-between gap-5 pt-6 text-[11px] text-muted md:flex-row md:items-center">
-        <a href="#" class="text-[18px] font-semibold tracking-[-0.075em] text-[#171717]">GRISK.DEV</a>
-        <p>Сайты и дизайн для бизнеса</p>
-        <p>© {{ new Date().getFullYear() }} GRISK.DEV. Все права защищены.</p>
+      <div class="grid gap-8 pt-8 md:grid-cols-[1fr_1fr] md:items-end">
+        <div class="flex flex-col gap-3 text-[13px]">
+          <a href="https://t.me/griskyy" target="_blank" rel="noopener noreferrer" class="w-fit text-[#171717] transition-opacity hover:opacity-60">Telegram: @griskyy</a>
+          <a href="mailto:griskyy@yandex.ru" class="w-fit text-muted transition-colors hover:text-[#171717]">griskyy@yandex.ru</a>
+          <a href="mailto:grisky@icloud.com" class="w-fit text-muted transition-colors hover:text-[#171717]">grisky@icloud.com</a>
+        </div>
+        <div class="flex flex-col justify-between gap-5 text-[11px] text-muted md:items-end">
+          <a href="#" class="text-[18px] font-semibold tracking-[-0.075em] text-[#171717]">GRISK.DEV</a>
+          <p>Сайты и дизайн для бизнеса</p>
+          <p>© {{ new Date().getFullYear() }} GRISK.DEV. Все права защищены.</p>
+        </div>
       </div>
     </footer>
   </main>
