@@ -54,47 +54,63 @@ const projects = [
 <template>
   <main>
     <header class="container-shell">
-      <div class="flex h-[76px] items-center justify-between border-b hairline">
-        <a href="#" class="text-[21px] font-semibold tracking-[-0.075em]" aria-label="GRISK.DEV — на главную">
+      <div class="flex min-h-[88px] items-center justify-between border-b hairline">
+        <a href="#" class="text-[22px] font-semibold tracking-[-0.08em]" aria-label="GRISK.DEV — на главную">
           GRISK.DEV<span class="text-[#92928b]">®</span>
         </a>
 
-        <nav class="hidden items-center gap-8 text-[13px] text-muted md:flex" aria-label="Основная навигация">
+        <nav class="hidden items-center gap-9 text-[13px] text-muted md:flex" aria-label="Основная навигация">
           <a href="#services" class="transition-colors hover:text-black">Услуги</a>
-          <a href="#projects" class="transition-colors hover:text-black">Работы</a>
+          <a href="#projects" class="transition-colors hover:text-black">Проекты</a>
           <a href="#about" class="transition-colors hover:text-black">Обо мне</a>
         </nav>
 
         <a
           href="#contact"
-          class="inline-flex items-center gap-2 rounded-full border border-[#171717] px-4 py-2.5 text-[12px] font-medium transition-colors hover:bg-[#171717] hover:text-white"
+          class="inline-flex items-center gap-2 rounded-full border border-[#171717] px-5 py-3 text-[12px] font-medium transition-colors hover:bg-[#171717] hover:text-white"
         >
           Обсудить проект <MoveUpRight :size="14" :stroke-width="1.7" />
         </a>
       </div>
     </header>
 
-    <section class="container-shell pb-24 pt-20 md:pb-32 md:pt-28">
-      <div class="mb-8 flex items-center gap-3">
-        <span class="h-2 w-2 rounded-full bg-[#9bdc55]" />
-        <p class="eyebrow text-muted">Независимая digital-практика · Работаю над проектами</p>
+    <section class="container-shell pb-28 pt-24 md:pb-40 md:pt-36">
+      <div class="mb-10 flex flex-wrap items-center justify-between gap-4 md:mb-14">
+        <div class="flex items-center gap-3">
+          <span class="h-2 w-2 rounded-full bg-[#9bdc55]" />
+          <p class="eyebrow text-muted">Независимая digital-практика</p>
+        </div>
+        <p class="eyebrow text-muted">WEB DEVELOPMENT &nbsp; / &nbsp; MARKETPLACE DESIGN</p>
       </div>
 
-      <h1 class="display-heading max-w-[1080px]">
-        Цифровые решения
-        <span class="block text-[#92928b]">для вашего бизнеса.</span>
+      <h1 class="display-heading max-w-[1120px]">
+        Делаю цифровое
+        <span class="block text-[#92928b]">понятным.</span>
       </h1>
 
-      <div class="mt-12 flex flex-col justify-between gap-8 border-t hairline pt-6 md:mt-16 md:flex-row md:items-end">
-        <p class="max-w-[440px] text-[16px] leading-[1.65] text-muted md:text-[18px]">
-          Разрабатываю современные сайты и создаю визуальный контент, который помогает бизнесу выглядеть убедительно и выделяться.
-        </p>
+      <div class="mt-14 grid gap-8 border-t hairline pt-7 md:mt-20 md:grid-cols-[1fr_minmax(260px,420px)] md:items-end md:gap-12">
+        <div class="flex flex-wrap items-center gap-x-8 gap-y-3 text-[12px] text-muted">
+          <span>01 — Сайты для бизнеса</span>
+          <span>02 — Дизайн карточек товаров</span>
+        </div>
 
-        <a href="#projects" class="group inline-flex items-center gap-3 text-[13px] font-medium">
-          Смотреть работы
-          <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#b7f36b] transition-transform group-hover:translate-x-1 group-hover:translate-y-1">
-            <ArrowDownRight :size="18" :stroke-width="1.6" />
-          </span>
+        <div class="max-w-[420px]">
+          <p class="text-[16px] leading-[1.75] text-muted md:text-[17px]">
+            Разрабатываю сайты и создаю визуальный контент для компаний, которым важно уверенно выглядеть в интернете.
+          </p>
+          <a href="#projects" class="group mt-7 inline-flex items-center gap-3 text-[13px] font-medium">
+            Смотреть проекты
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#b7f36b] transition-transform group-hover:translate-x-1 group-hover:translate-y-1">
+              <ArrowDownRight :size="18" :stroke-width="1.6" />
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-20 flex items-center justify-between border-t hairline pt-5 md:mt-28">
+        <p class="eyebrow text-muted">Независимая практика · 2026</p>
+        <a href="#services" class="eyebrow inline-flex items-center gap-2 text-muted transition-colors hover:text-black">
+          Изучить услуги <ArrowDownRight :size="14" />
         </a>
       </div>
     </section>
