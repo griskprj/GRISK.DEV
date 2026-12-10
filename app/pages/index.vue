@@ -138,51 +138,58 @@ const projects = [
       </div>
     </section>
 
-    <section id="projects" class="container-shell py-20 md:py-28">
-      <div class="mb-12 flex items-end justify-between gap-6 md:mb-16">
-        <div>
-          <p class="eyebrow mb-5 text-muted">02 / Проекты</p>
-          <h2 class="section-heading">Проекты<span class="text-muted">.</span></h2>
-        </div>
-        <span class="eyebrow hidden text-muted md:block">Концепты проектов · 2026</span>
+    <section id="projects" class="container-shell py-24 md:py-32">
+      <div class="mb-12 md:mb-16">
+        <p class="eyebrow mb-5 text-muted">02 / Проекты</p>
+        <h2 class="section-heading">Примеры работ<span class="text-muted">.</span></h2>
       </div>
 
-      <div class="grid gap-x-6 gap-y-12 md:grid-cols-2">
+      <div class="grid gap-x-6 gap-y-14 md:grid-cols-2 md:gap-y-16">
         <article
           v-for="(project, index) in projects"
           :key="project.number"
-          class="project-card group"
+          class="project-card group min-w-0"
           :class="index === 0 ? 'md:col-span-2' : ''"
         >
           <div
-            class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3]"
-            :class="index === 0 ? 'md:aspect-[2.05/1]' : ''"
+            class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3] transition-colors duration-300 group-hover:bg-[#e3e3dc]"
+            :class="index === 0 ? 'md:aspect-[2.15/1]' : ''"
           >
-            <div class="absolute inset-5 border border-[#d5d5ce] md:inset-8" />
-            <div class="relative text-center">
-              <p class="eyebrow mb-3 text-[#777772]">{{ project.category }}</p>
-              <p class="text-2xl font-medium tracking-[-0.06em] text-[#aaa9a1] md:text-4xl">
+            <div class="absolute inset-4 border border-[#d5d5ce] md:inset-7" />
+            <div class="relative max-w-[80%] text-center">
+              <span class="eyebrow text-[#777772]">{{ project.category }}</span>
+              <p class="mt-4 text-3xl font-medium tracking-[-0.07em] text-[#aaa9a1] md:text-5xl">
                 {{ project.title }}
               </p>
-              <p class="mt-3 text-[10px] uppercase tracking-[0.16em] text-[#92928b]">
-                Изображение проекта появится здесь
+              <p class="mt-4 text-[10px] uppercase tracking-[0.14em] text-[#92928b]">
+                Превью проекта
               </p>
             </div>
-            <span class="absolute bottom-4 left-4 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-1.5 text-[10px] text-[#55554f]">
+            <span class="absolute bottom-5 left-5 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-2 text-[10px] text-[#55554f]">
               {{ project.label }}
+            </span>
+            <span class="absolute right-5 top-5 text-[11px] tabular-nums text-[#777772]">
+              {{ project.number }}
             </span>
           </div>
 
-          <div class="flex items-start justify-between gap-5 pt-5">
-            <div>
+          <div class="flex items-start justify-between gap-6 pt-5 md:pt-6">
+            <div class="min-w-0">
               <p class="eyebrow mb-2 text-muted">{{ project.category }}</p>
-              <h3 class="text-[22px] font-medium tracking-[-0.055em]">{{ project.title }}</h3>
-              <p class="mt-2 max-w-[420px] text-[13px] leading-relaxed text-muted">{{ project.description }}</p>
+              <h3 class="text-[23px] font-medium tracking-[-0.06em] md:text-[26px]">{{ project.title }}</h3>
+              <p class="mt-2 max-w-[460px] text-[13px] leading-[1.7] text-muted md:text-[14px]">
+                {{ project.description }}
+              </p>
             </div>
-            <span class="eyebrow pt-1 text-muted">{{ project.number }}</span>
+            <span class="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline text-[#777772] transition-all duration-300 group-hover:border-[#171717] group-hover:bg-[#171717] group-hover:text-white">
+              <ArrowUpRight :size="16" :stroke-width="1.5" />
+            </span>
           </div>
         </article>
       </div>
+      <p class="mt-14 border-t hairline pt-5 text-[11px] leading-relaxed text-muted">
+        Представленные работы — концепты для демонстрации подхода и возможностей.
+      </p>
     </section>
 
     <section id="about" class="bg-[#eaeae4]">
