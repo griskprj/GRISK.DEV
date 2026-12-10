@@ -130,10 +130,12 @@ const projects = [
         </div>
 
         <div class="grid gap-4 md:grid-cols-2 md:gap-5">
-          <article
+          <NuxtLink
             v-for="service in services"
             :key="service.number"
-            class="group flex min-h-[360px] flex-col border hairline bg-[#f8f8f5] p-7 transition-colors duration-300 hover:bg-white md:min-h-[410px] md:p-10"
+            :to="service.href"
+            :aria-label="service.title + ' — обсудить проект'"
+            class="group flex min-h-[360px] flex-col border hairline bg-[#f8f8f5] p-7 transition-all duration-300 hover:bg-white hover:border-[#171717] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171717] md:min-h-[410px] md:p-10"
           >
             <div class="flex items-center justify-between">
               <span class="eyebrow text-muted">{{ service.number }} / SERVICE</span>
@@ -160,7 +162,7 @@ const projects = [
                 {{ tag }}
               </span>
             </div>
-          </article>
+          </NuxtLink>
         </div>
       </div>
     </section>
