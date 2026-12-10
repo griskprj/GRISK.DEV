@@ -153,49 +153,62 @@ const projects = [
       </div>
 
       <div class="grid gap-x-6 gap-y-14 md:grid-cols-2 md:gap-y-16">
-        <component
-          :is="project.href ? 'NuxtLink' : 'article'"
-          v-for="(project, index) in projects"
-          :key="project.number"
-          :to="project.href"
-          class="project-card group min-w-0 block"
-          :class="index === 0 ? 'md:col-span-2' : ''"
-        >
-          <div
-            class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3] transition-colors duration-300 group-hover:bg-[#e3e3dc]"
-            :class="index === 0 ? 'md:aspect-[2.15/1]' : ''"
+        <template v-for="(project, index) in projects" :key="project.number">
+          <NuxtLink
+            v-if="project.href"
+            :to="project.href"
+            class="project-card group block min-w-0"
+            :class="index === 0 ? 'md:col-span-2' : ''"
           >
-            <div class="absolute inset-4 border border-[#d5d5ce] md:inset-7" />
-            <div class="relative max-w-[80%] text-center">
-              <span class="eyebrow text-[#777772]">{{ project.category }}</span>
-              <p class="mt-4 text-3xl font-medium tracking-[-0.07em] text-[#aaa9a1] md:text-5xl">
-                {{ project.title }}
-              </p>
-              <p class="mt-4 text-[10px] uppercase tracking-[0.14em] text-[#92928b]">
-                Превью проекта
-              </p>
+            <div class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3] transition-colors duration-300 group-hover:bg-[#e3e3dc]" :class="index === 0 ? 'md:aspect-[2.15/1]' : ''">
+              <div class="absolute inset-4 border border-[#d5d5ce] md:inset-7" />
+              <div class="relative max-w-[80%] text-center">
+                <span class="eyebrow text-[#777772]">{{ project.category }}</span>
+                <p class="mt-4 text-3xl font-medium tracking-[-0.07em] text-[#aaa9a1] md:text-5xl">{{ project.title }}</p>
+                <p class="mt-4 text-[10px] uppercase tracking-[0.14em] text-[#92928b]">Открыть кейс</p>
+              </div>
+              <span class="absolute bottom-5 left-5 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-2 text-[10px] text-[#55554f]">{{ project.label }}</span>
+              <span class="absolute right-5 top-5 text-[11px] tabular-nums text-[#777772]">{{ project.number }}</span>
             </div>
-            <span class="absolute bottom-5 left-5 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-2 text-[10px] text-[#55554f]">
-              {{ project.label }}
-            </span>
-            <span class="absolute right-5 top-5 text-[11px] tabular-nums text-[#777772]">
-              {{ project.number }}
-            </span>
-          </div>
+            <div class="flex items-start justify-between gap-6 pt-5 md:pt-6">
+              <div class="min-w-0">
+                <p class="eyebrow mb-2 text-muted">{{ project.category }}</p>
+                <h3 class="text-[23px] font-medium tracking-[-0.06em] md:text-[26px]">{{ project.title }}</h3>
+                <p class="mt-2 max-w-[460px] text-[13px] leading-[1.7] text-muted md:text-[14px]">{{ project.description }}</p>
+              </div>
+              <span class="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline text-[#777772] transition-all duration-300 group-hover:border-[#171717] group-hover:bg-[#171717] group-hover:text-white">
+                <ArrowUpRight :size="16" :stroke-width="1.5" />
+              </span>
+            </div>
+          </NuxtLink>
 
-          <div class="flex items-start justify-between gap-6 pt-5 md:pt-6">
-            <div class="min-w-0">
-              <p class="eyebrow mb-2 text-muted">{{ project.category }}</p>
-              <h3 class="text-[23px] font-medium tracking-[-0.06em] md:text-[26px]">{{ project.title }}</h3>
-              <p class="mt-2 max-w-[460px] text-[13px] leading-[1.7] text-muted md:text-[14px]">
-                {{ project.description }}
-              </p>
+          <article
+            v-else
+            class="project-card group min-w-0"
+            :class="index === 0 ? 'md:col-span-2' : ''"
+          >
+            <div class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3] transition-colors duration-300 group-hover:bg-[#e3e3dc]" :class="index === 0 ? 'md:aspect-[2.15/1]' : ''">
+              <div class="absolute inset-4 border border-[#d5d5ce] md:inset-7" />
+              <div class="relative max-w-[80%] text-center">
+                <span class="eyebrow text-[#777772]">{{ project.category }}</span>
+                <p class="mt-4 text-3xl font-medium tracking-[-0.07em] text-[#aaa9a1] md:text-5xl">{{ project.title }}</p>
+                <p class="mt-4 text-[10px] uppercase tracking-[0.14em] text-[#92928b]">Превью проекта</p>
+              </div>
+              <span class="absolute bottom-5 left-5 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-2 text-[10px] text-[#55554f]">{{ project.label }}</span>
+              <span class="absolute right-5 top-5 text-[11px] tabular-nums text-[#777772]">{{ project.number }}</span>
             </div>
-            <span class="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline text-[#777772] transition-all duration-300 group-hover:border-[#171717] group-hover:bg-[#171717] group-hover:text-white">
-              <ArrowUpRight :size="16" :stroke-width="1.5" />
-            </span>
-          </div>
-        </component>
+            <div class="flex items-start justify-between gap-6 pt-5 md:pt-6">
+              <div class="min-w-0">
+                <p class="eyebrow mb-2 text-muted">{{ project.category }}</p>
+                <h3 class="text-[23px] font-medium tracking-[-0.06em] md:text-[26px]">{{ project.title }}</h3>
+                <p class="mt-2 max-w-[460px] text-[13px] leading-[1.7] text-muted md:text-[14px]">{{ project.description }}</p>
+              </div>
+              <span class="mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline text-[#777772]">
+                <ArrowUpRight :size="16" :stroke-width="1.5" />
+              </span>
+            </div>
+          </article>
+        </template>
       </div>
       <p class="mt-14 border-t hairline pt-5 text-[11px] leading-relaxed text-muted">
         MotoBind — мой собственный продукт. Остальные примеры — концепты для демонстрации подхода и возможностей.
