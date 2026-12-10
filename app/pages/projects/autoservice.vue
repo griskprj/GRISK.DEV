@@ -46,7 +46,7 @@ const faqs = [
           <a href="#faq" class="transition hover:text-[#c7f34a]">Вопросы</a>
           <a href="#contacts" class="transition hover:text-[#c7f34a]">Контакты</a>
         </nav>
-        <a href="#contacts" class="rounded-md bg-[#c7f34a] px-4 py-3 text-[11px] font-semibold text-[#090d12] transition hover:bg-[#d7ff68]">Оставить заявку <ArrowUpRight :size="14" class="ml-1 inline" /></a>
+        <a href="#contacts" class="rounded-md bg-[#c7f34a] px-4 py-3 text-[11px] font-semibold transition hover:bg-[#d7ff68]" style="color: #090d12 !important;">Оставить заявку <ArrowUpRight :size="14" class="ml-1 inline" /></a>
       </div>
     </header>
 
@@ -57,7 +57,7 @@ const faqs = [
           <h1 class="max-w-[650px] text-[clamp(3.2rem,7vw,6.8rem)] font-bold leading-[0.9] tracking-[-0.075em]">Ремонт без<br />неожиданностей<span class="text-[#c7f34a]">.</span></h1>
           <p class="mt-7 max-w-[460px] text-[15px] leading-7 text-white/55">Диагностика и обслуживание автомобиля с понятным объяснением работ и предварительным согласованием стоимости.</p>
           <div class="mt-9 flex flex-wrap items-center gap-3">
-            <a href="#contacts" class="inline-flex items-center gap-3 rounded-md bg-[#c7f34a] px-5 py-4 text-[12px] font-bold text-[#090d12] transition hover:bg-[#d7ff68]">Записаться в сервис <ArrowRight :size="15" /></a>
+            <a href="#contacts" class="inline-flex items-center gap-3 rounded-md bg-[#c7f34a] px-5 py-4 text-[12px] font-bold transition hover:bg-[#d7ff68]" style="color: #090d12 !important;">Записаться в сервис <ArrowRight :size="15" /></a>
             <a href="#services" class="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-4 text-[12px] text-white/80 transition hover:border-white/50">Наши услуги</a>
           </div>
           <div class="mt-12 flex flex-wrap gap-x-8 gap-y-4 border-t border-white/10 pt-6 text-[11px] text-white/55">
@@ -132,7 +132,7 @@ const faqs = [
     <section id="contacts" class="mx-auto max-w-[1320px] px-5 py-20 lg:px-8 lg:py-24">
       <div class="grid gap-8 rounded-xl border border-[#c7f34a]/25 bg-[#131b20] p-7 md:p-12 lg:grid-cols-[1fr_auto] lg:items-end">
         <div><p class="mb-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#c7f34a]">Запись в сервис</p><h2 class="max-w-[700px] text-4xl font-bold leading-[1.02] tracking-[-0.06em] md:text-6xl">Есть вопрос по автомобилю?</h2><p class="mt-5 max-w-[460px] text-[13px] leading-6 text-white/50">Свяжитесь с нами, чтобы обсудить проблему и договориться об осмотре.</p></div>
-        <a href="/#contact" class="inline-flex items-center justify-center gap-3 rounded-md bg-[#c7f34a] px-6 py-4 text-[12px] font-bold text-[#090d12] transition hover:bg-[#d7ff68]">Оставить заявку <ArrowRight :size="15" /></a>
+        <a href="/#contact" class="inline-flex items-center justify-center gap-3 rounded-md bg-[#c7f34a] px-6 py-4 text-[12px] font-bold transition hover:bg-[#d7ff68]" style="color: #090d12 !important;">Оставить заявку <ArrowRight :size="15" /></a>
       </div>
     </section>
 
