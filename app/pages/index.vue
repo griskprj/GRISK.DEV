@@ -107,7 +107,7 @@ const projects = [
             Разрабатываю сайты на Nuxt и создаю инфографику для товаров на Ozon и Wildberries. От структуры и визуальной идеи до готового результата.
           </p>
           <div class="mt-7 flex flex-wrap items-center gap-3">
-            <a href="#projects" class="group inline-flex items-center gap-3 rounded-full bg-[#171717] px-5 py-3.5 text-[13px] font-medium transition-transform hover:translate-y-[-2px]" style="color: #ffffff !important;">
+            <a href="#projects" class="group inline-flex items-center gap-3 rounded-full bg-[#c7f34a] px-5 py-3.5 text-[13px] font-medium text-[#171717] transition-transform hover:translate-y-[-2px] hover:bg-[#d7ff68]">
               Смотреть проекты <ArrowDownRight :size="16" :stroke-width="1.6" />
             </a>
             <a href="#contact" class="inline-flex items-center gap-2 rounded-full border hairline px-5 py-3.5 text-[13px] font-medium transition-colors hover:border-[#171717]">
@@ -277,8 +277,7 @@ const projects = [
             href="https://t.me/griskyy"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-3 rounded-full bg-[#171717] px-6 py-4 text-[13px] font-medium transition-transform hover:translate-y-[-2px]"
-            style="color: #ffffff !important;"
+            class="inline-flex items-center gap-3 rounded-full bg-[#c7f34a] px-6 py-4 text-[13px] font-medium text-[#171717] transition-transform hover:translate-y-[-2px] hover:bg-[#d7ff68]"
           >
             Написать в Telegram <MoveUpRight :size="16" />
           </a>
