@@ -46,14 +46,14 @@ const projects = [
     image: '/images/projects/marketplace/tape-01.webp',
   },
   {
-    number: '04',
+    number: '03',
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Автосервис',
     description: 'Концепция сайта для современной автомобильной мастерской.',
     label: 'Концепт сайта',
   },
   {
-    number: '03',
+    number: '04',
     category: 'WEB DESIGN / DEVELOPMENT',
     title: 'Строительная компания',
     description: 'Цифровая презентация услуг и реализованных проектов.',
