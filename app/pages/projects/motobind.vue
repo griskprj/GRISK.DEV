@@ -29,7 +29,7 @@ useSeoMeta({
           <p class="text-[18px] leading-[1.65] tracking-[-0.025em] md:text-[21px]">
             Пространство, в котором мотоциклист может следить за своим мотоциклом, обслуживанием и получать полезные технические знания.
           </p>
-          <a href="https://motobind.ru/" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-3 rounded-full bg-[#171717] px-6 py-4 text-[13px] font-medium text-white transition-transform hover:translate-y-[-2px]">
+          <a href="https://motobind.ru/" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-3 rounded-full bg-[#7654e8] px-6 py-4 text-[13px] font-semibold !text-white transition-transform hover:translate-y-[-2px]" style="color: #ffffff !important;">
             Открыть MotoBind <ArrowUpRight :size="16" />
           </a>
         </div>
@@ -104,8 +104,8 @@ useSeoMeta({
 
         <div class="grid gap-8 md:grid-cols-2 md:gap-6">
           <figure>
-            <div class="overflow-hidden rounded-[4px] border hairline bg-[#111216]">
-              <img src="/images/projects/motobind/manuals.webp" alt="Раздел технических мануалов MotoBind" class="block h-auto w-full" loading="lazy" />
+            <div class="aspect-[4/3] overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+              <img src="/images/projects/motobind/manuals.webp" alt="Раздел технических мануалов MotoBind" class="block h-full w-full object-contain" loading="lazy" />
             </div>
             <figcaption class="pt-4">
               <span class="text-[17px] font-medium tracking-[-0.04em]">База мануалов</span>
@@ -113,8 +113,8 @@ useSeoMeta({
             </figcaption>
           </figure>
           <figure>
-            <div class="overflow-hidden rounded-[4px] border hairline bg-[#111216]">
-              <img src="/images/projects/motobind/learning.webp" alt="Обучающая статья в MotoBind" class="block h-auto w-full" loading="lazy" />
+            <div class="aspect-[4/3] overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+              <img src="/images/projects/motobind/learning.webp" alt="Обучающая статья в MotoBind" class="block h-full w-full object-contain" loading="lazy" />
             </div>
             <figcaption class="pt-4">
               <span class="text-[17px] font-medium tracking-[-0.04em]">Обучающие материалы</span>
