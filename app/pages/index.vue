@@ -160,15 +160,12 @@ const projects = [
             class="project-card group block min-w-0"
             :class="index === 0 ? 'md:col-span-2' : ''"
           >
-            <div class="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e9e3] transition-colors duration-300 group-hover:bg-[#e3e3dc]" :class="index === 0 ? 'md:aspect-[2.15/1]' : ''">
-              <div class="absolute inset-4 border border-[#d5d5ce] md:inset-7" />
-              <div class="relative max-w-[80%] text-center">
-                <span class="eyebrow text-[#777772]">{{ project.category }}</span>
-                <p class="mt-4 text-3xl font-medium tracking-[-0.07em] text-[#aaa9a1] md:text-5xl">{{ project.title }}</p>
-                <p class="mt-4 text-[10px] uppercase tracking-[0.14em] text-[#92928b]">Открыть кейс</p>
-              </div>
-              <span class="absolute bottom-5 left-5 rounded-full border border-[#d5d5ce] bg-[#f5f5f2] px-3 py-2 text-[10px] text-[#55554f]">{{ project.label }}</span>
-              <span class="absolute right-5 top-5 text-[11px] tabular-nums text-[#777772]">{{ project.number }}</span>
+            <div class="relative aspect-[2.15/1] overflow-hidden bg-[#101014]">
+              <img src="/images/projects/motobind/landing.webp" alt="Главная страница MotoBind" class="block h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.015]" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" />
+              <span class="absolute bottom-5 left-5 rounded-full border border-white/25 bg-black/45 px-3 py-2 text-[10px] text-white backdrop-blur-sm">{{ project.label }}</span>
+              <span class="absolute right-5 top-5 text-[11px] tabular-nums text-white/80">{{ project.number }}</span>
+              <span class="absolute bottom-5 right-5 inline-flex items-center gap-2 text-[11px] font-medium text-white">Смотреть кейс <ArrowUpRight :size="14" /></span>
             </div>
             <div class="flex items-start justify-between gap-6 pt-5 md:pt-6">
               <div class="min-w-0">
