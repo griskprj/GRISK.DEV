@@ -104,7 +104,7 @@ useSeoMeta({
 
         <div class="grid gap-8 md:grid-cols-2 md:gap-6">
           <figure>
-            <div class="aspect-[4/3] overflow-hidden rounded-[4px] border hairline bg-[#111216]">
+            <div class="aspect-[16/9] overflow-hidden rounded-[4px] border hairline bg-[#111216]">
               <img src="/images/projects/motobind/manuals.webp" alt="Раздел технических мануалов MotoBind" class="block h-full w-full object-contain" loading="lazy" />
             </div>
             <figcaption class="pt-4">
