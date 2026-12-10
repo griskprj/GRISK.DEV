@@ -75,7 +75,7 @@ const services = [
     <section class="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
       <div class="flex flex-col justify-between gap-8 border border-white/15 p-7 md:flex-row md:items-end md:p-12">
         <div><p class="mb-5 text-[10px] uppercase tracking-[0.22em] text-[#ef684b]">03 / Запись</p><h2 class="max-w-[700px] text-[clamp(2.8rem,6vw,6rem)] font-semibold leading-[0.88] tracking-[-0.08em]">Автомобиль<br />требует внимания?</h2><p class="mt-6 max-w-[440px] text-[13px] leading-[1.7] text-white/45">Оставьте заявку — обсудим симптомы и подскажем, с чего начать.</p></div>
-        <a href="#top" class="inline-flex items-center gap-3 self-start rounded-full bg-[#ef684b] px-6 py-4 text-[12px] font-semibold text-[#111214] transition-transform hover:translate-y-[-2px] md:self-auto">Обсудить обслуживание <MoveUpRight :size="15" /></a>
+        <a href="mailto:hello@garage27.example" class="inline-flex items-center gap-3 self-start rounded-full bg-[#ef684b] px-6 py-4 text-[12px] font-semibold text-[#111214] transition-transform hover:translate-y-[-2px] md:self-auto">Обсудить обслуживание <MoveUpRight :size="15" /></a>
       </div>
     </section>
 
