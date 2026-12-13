@@ -164,7 +164,22 @@ const steps = [
           </div>
         </article>
 
-        <p class="mt-5 max-w-[700px] text-[10px] leading-5 text-[#85867e]">Показан один отзыв, текст которого сверён со скриншотом. Количество — 51 отзыв по предоставленному скриншоту; данные могут обновляться на Яндекс Картах.</p>
+        <article class="mt-4 max-w-[760px] border border-[#d2d1c9] bg-[#f4f3ef] p-6 md:p-8">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <p class="text-[15px] font-semibold">Илья</p>
+              <p class="mt-1 text-[11px] text-[#85867e]">Знаток города 4 уровня</p>
+            </div>
+            <span class="shrink-0 text-[13px] tracking-[0.1em] text-[#e2b51c]" aria-label="5 звёзд">★★★★★</span>
+          </div>
+          <p class="mt-5 text-[14px] leading-7 text-[#45463f]">«Привозил на химчистку ковролин салона олдскульного джипа. Пятнам много лет, салон светлый. Особенно иллюзий не питал, просто хотелось почище. Результат — мои рекомендации и благодарность. Чудеса бывают. Рекомендую на все 100% и место, и мастера Евгения. Удачи.»</p>
+          <div class="mt-6 flex items-center justify-between border-t border-[#deddd6] pt-4">
+            <span class="text-[11px] text-[#85867e]">22 октября 2025 · Яндекс Карты</span>
+            <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[11px] font-medium text-[#20211f] underline underline-offset-4 hover:text-[#71804a]">Открыть оригинал <ArrowUpRight :size="13" /></a>
+          </div>
+        </article>
+
+        <p class="mt-5 max-w-[700px] text-[10px] leading-5 text-[#85867e]">Показаны два отзыва, текст которых сверен со скриншотами. Количество — 51 отзыв по предоставленному скриншоту; данные могут обновляться на Яндекс Картах.</p>
       </div>
     </section>
 
