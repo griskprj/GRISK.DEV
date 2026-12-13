@@ -32,7 +32,7 @@ const steps = [
         <a href="#" class="text-[20px] font-semibold tracking-[-0.07em]">topchist<span class="text-[#71804a]">.</span></a>
         <nav class="hidden items-center gap-8 text-[12px] text-[#555650] md:flex">
           <a href="#services" class="hover:text-[#20211f]">Услуги</a>
-          <a href="#about" class="hover:text-[#20211f]">О студии</a>
+          <a href="#works" class="hover:text-[#20211f]">Работы</a><a href="#about" class="hover:text-[#20211f]">О студии</a>
           <a href="#contacts" class="hover:text-[#20211f]">Контакты</a>
         </nav>
         <a href="tel:+79269099445" class="inline-flex items-center gap-2 border border-[#20211f] px-4 py-3 text-[12px] font-medium transition hover:bg-[#20211f] hover:text-white">
@@ -99,6 +99,41 @@ const steps = [
         </div>
         <p class="mt-4 text-[10px] leading-5 text-[#85867e]">Информация и цены перенесены из публичного каталога студии. Условия и актуальность прайса необходимо подтвердить у Topchist.</p>
       </div>
+    </section>
+
+    <section id="works" class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-24">
+      <div class="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+        <div>
+          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Примеры работ</p>
+          <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Результат виден на фото</h2>
+        </div>
+        <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/gallery/?ll=37.604196%2C55.851925&z=13" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[12px] text-[#555650] underline underline-offset-4 hover:text-[#71804a]">Вся галерея на Яндекс Картах <ArrowUpRight :size="13" /></a>
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-2">
+        <article class="min-w-0">
+          <div class="grid grid-cols-2 gap-2">
+            <img src="https://avatars.mds.yandex.net/get-ydo/11374192/2a0000018e77952057571be48b70275f84a3/diploma" alt="Химчистка тканевых сидений — до и после" class="aspect-[4/5] h-full w-full object-cover" loading="lazy" />
+            <img src="https://avatars.mds.yandex.net/get-ydo/5575550/2a000001882e054e497c0983140148b999ed/diploma" alt="Очистка светлых кожаных сидений — до и после" class="aspect-[4/5] h-full w-full object-cover" loading="lazy" />
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-4">
+            <div><h3 class="text-[20px] font-medium tracking-[-0.04em]">Химчистка салона</h3><p class="mt-2 max-w-[420px] text-[12px] leading-5 text-[#77786f]">Примеры очистки тканевой обивки и светлой кожи. Фотографии до и после из портфолио студии.</p></div>
+            <span class="shrink-0 text-[10px] text-[#85867e]">01 / 02</span>
+          </div>
+        </article>
+
+        <article class="min-w-0">
+          <div class="grid grid-cols-2 gap-2">
+            <img src="https://avatars.mds.yandex.net/get-ydo/4450025/2a0000017c29302cd24e16effe223dcdc8e1/diploma" alt="Полировка кузовной детали — до и после" class="aspect-[4/5] h-full w-full object-cover" loading="lazy" />
+            <img src="https://avatars.mds.yandex.net/get-ydo/11374192/2a00000192b8fa273e287127b109740c664c/diploma" alt="Очистка кожаного сиденья — до и после" class="aspect-[4/5] h-full w-full object-cover" loading="lazy" />
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-4">
+            <div><h3 class="text-[20px] font-medium tracking-[-0.04em]">Полировка и уход за кожей</h3><p class="mt-2 max-w-[420px] text-[12px] leading-5 text-[#77786f]">Локальная работа с лакокрасочным покрытием и восстановление чистоты кожаной обивки.</p></div>
+            <span class="shrink-0 text-[10px] text-[#85867e]">03 / 04</span>
+          </div>
+        </article>
+      </div>
+      <p class="mt-8 border-t border-[#d9d8d1] pt-4 text-[10px] leading-5 text-[#85867e]">Фотографии опубликованы в профиле Topchist Detailing на Яндекс Исполнителях. Перед публикацией коммерческого сайта рекомендуем согласовать использование материалов с владельцем.</p>
     </section>
 
     <section id="about" class="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr] lg:px-8 lg:py-24">
