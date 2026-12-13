@@ -67,6 +67,14 @@ const projects = [
     description: 'Инфографика товара с акцентом на детали и характеристики.',
     label: 'Концепт карточки',
   },
+  {
+    number: '06',
+    category: 'WEB DESIGN / DEVELOPMENT',
+    title: 'Topchist Detailing',
+    description: 'Концепция сайта для студии детейлинга и ухода за автомобилями.',
+    label: 'Концепт сайта',
+    href: '/projects/topchist',
+  },
 ]
 </script>
 
