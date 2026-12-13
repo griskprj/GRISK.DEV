@@ -26,10 +26,10 @@ const steps = [
 </script>
 
 <template>
-  <main class="min-h-screen bg-[#f4f3ef] text-[#20211f]">
-    <header class="border-b border-[#d9d8d1]">
+  <main class="min-h-screen bg-[#f7f7f7] text-[#20211f]">
+    <header class="border-b border-[#dddddd]">
       <div class="mx-auto flex min-h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8">
-        <a href="#" class="text-[20px] font-semibold tracking-[-0.07em]">topchist<span class="text-[#71804a]">.</span></a>
+        <a href="#" class="text-[20px] font-semibold tracking-[-0.07em]">topchist<span class="text-[#555555]">.</span></a>
         <nav class="hidden items-center gap-8 text-[12px] text-[#555650] md:flex">
           <a href="#services" class="hover:text-[#20211f]">Услуги</a>
           <a href="#works" class="hover:text-[#20211f]">Работы</a><a href="#training" class="hover:text-[#20211f]">Обучение</a><a href="#reviews" class="hover:text-[#20211f]">Отзывы</a><a href="#about" class="hover:text-[#20211f]">О студии</a>
@@ -43,14 +43,14 @@ const steps = [
 
     <section class="mx-auto grid max-w-[1240px] gap-10 px-5 py-14 md:py-20 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:px-8">
       <div>
-        <p class="mb-6 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Детейлинг-студия · Москва</p>
+        <p class="mb-6 text-[11px] uppercase tracking-[0.16em] text-[#555555]">Детейлинг-студия · Москва</p>
         <h1 class="max-w-[620px] text-[clamp(2.8rem,5.6vw,5.6rem)] font-medium leading-[0.98] tracking-[-0.075em]">Уход за автомобилем. Без лишнего.</h1>
         <p class="mt-7 max-w-[470px] text-[15px] leading-7 text-[#66675f]">Химчистка салона, полировка кузова и подготовка автомобиля к продаже. Сначала обсуждаем задачу и состояние машины, затем согласуем работы.</p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#services" class="inline-flex items-center gap-3 bg-[#71804a] px-5 py-4 text-[12px] font-medium text-white transition hover:bg-[#5e6b3b]">Посмотреть услуги <ArrowUpRight :size="15" /></a>
-          <a href="#contacts" class="inline-flex items-center gap-3 border border-[#c9c8c0] px-5 py-4 text-[12px] font-medium transition hover:border-[#20211f]">Контакты</a>
+          <a href="#services" class="inline-flex items-center gap-3 bg-[#222222] px-5 py-4 text-[12px] font-medium text-white transition hover:bg-black">Посмотреть услуги <ArrowUpRight :size="15" /></a>
+          <a href="#contacts" class="inline-flex items-center gap-3 border border-[#c8c8c8] px-5 py-4 text-[12px] font-medium transition hover:border-[#20211f]">Контакты</a>
         </div>
-        <div class="mt-12 border-t border-[#d9d8d1] pt-5 text-[12px] text-[#77786f]">
+        <div class="mt-12 border-t border-[#dddddd] pt-5 text-[12px] text-[#77786f]">
           Сигнальный проезд, 18 · Москва
         </div>
       </div>
@@ -64,36 +64,36 @@ const steps = [
       </div>
     </section>
 
-    <section id="services" class="border-y border-[#d9d8d1] bg-[#ebeae5]">
+    <section id="services" class="border-y border-[#dddddd] bg-[#eeeeee]">
       <div class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-20">
         <div class="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div>
-            <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Услуги и стоимость</p>
+            <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#555555]">Услуги и стоимость</p>
             <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Выберите нужный уход</h2>
           </div>
           <p class="max-w-[360px] text-[13px] leading-6 text-[#707168]">Цены указаны по прайсу студии. Итоговую стоимость и объём работ лучше уточнить перед визитом.</p>
         </div>
 
         <div class="mb-6 flex flex-wrap gap-2 text-[11px]">
-          <span class="border border-[#c9c8c0] bg-[#f4f3ef] px-3 py-2 text-[#555650]">Все услуги · 08</span>
-          <span class="border border-[#c9c8c0] px-3 py-2 text-[#77786f]">Салон</span>
-          <span class="border border-[#c9c8c0] px-3 py-2 text-[#77786f]">Кузов</span>
-          <span class="border border-[#c9c8c0] px-3 py-2 text-[#77786f]">Защита</span>
+          <span class="border border-[#c8c8c8] bg-[#f7f7f7] px-3 py-2 text-[#555650]">Все услуги · 08</span>
+          <span class="border border-[#c8c8c8] px-3 py-2 text-[#77786f]">Салон</span>
+          <span class="border border-[#c8c8c8] px-3 py-2 text-[#77786f]">Кузов</span>
+          <span class="border border-[#c8c8c8] px-3 py-2 text-[#77786f]">Защита</span>
         </div>
 
-        <div class="grid gap-px border border-[#d2d1c9] bg-[#d2d1c9] sm:grid-cols-2 lg:grid-cols-4">
-          <article v-for="service in services" :key="service.number" class="group flex min-h-[245px] flex-col bg-[#f4f3ef] p-5 transition-colors hover:bg-white md:p-6">
+        <div class="grid gap-px border border-[#d5d5d5] bg-[#d5d5d5] sm:grid-cols-2 lg:grid-cols-4">
+          <article v-for="service in services" :key="service.number" class="group flex min-h-[245px] flex-col bg-[#f7f7f7] p-5 transition-colors hover:bg-white md:p-6">
             <div class="flex items-center justify-between">
               <span class="text-[10px] tracking-[0.12em] text-[#85867e]">{{ service.number }}</span>
-              <span class="text-[10px] text-[#71804a]">{{ service.category }}</span>
+              <span class="text-[10px] text-[#555555]">{{ service.category }}</span>
             </div>
             <div class="mt-10">
               <h3 class="max-w-[230px] text-[19px] font-medium leading-[1.12] tracking-[-0.045em]">{{ service.title }}</h3>
               <p class="mt-3 min-h-[54px] text-[12px] leading-5 text-[#77786f]">{{ service.description }}</p>
             </div>
-            <div class="mt-auto flex items-end justify-between gap-3 border-t border-[#deddd6] pt-4">
+            <div class="mt-auto flex items-end justify-between gap-3 border-t border-[#e2e2e2] pt-4">
               <span class="text-[17px] font-semibold tracking-[-0.04em]">{{ service.price }}</span>
-              <a href="#contacts" :aria-label="'Уточнить стоимость услуги: ' + service.title" class="grid size-8 place-items-center rounded-full border border-[#c9c8c0] text-[#555650] transition group-hover:border-[#71804a] group-hover:bg-[#71804a] group-hover:text-white"><ArrowUpRight :size="15" /></a>
+              <a href="#contacts" :aria-label="'Уточнить стоимость услуги: ' + service.title" class="grid size-8 place-items-center rounded-full border border-[#c8c8c8] text-[#555650] transition group-hover:border-[#555555] group-hover:bg-[#555555] group-hover:text-white"><ArrowUpRight :size="15" /></a>
             </div>
           </article>
         </div>
@@ -104,10 +104,10 @@ const steps = [
     <section id="works" class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-24">
       <div class="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
         <div>
-          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Примеры работ</p>
+          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#555555]">Примеры работ</p>
           <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Результат виден на фото</h2>
         </div>
-        <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/gallery/?ll=37.604196%2C55.851925&z=13" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[12px] text-[#555650] underline underline-offset-4 hover:text-[#71804a]">Вся галерея на Яндекс Картах <ArrowUpRight :size="13" /></a>
+        <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/gallery/?ll=37.604196%2C55.851925&z=13" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[12px] text-[#555650] underline underline-offset-4 hover:text-[#555555]">Вся галерея на Яндекс Картах <ArrowUpRight :size="13" /></a>
       </div>
 
       <div class="grid gap-8 md:grid-cols-2">
@@ -133,60 +133,60 @@ const steps = [
           </div>
         </article>
       </div>
-      <p class="mt-8 border-t border-[#d9d8d1] pt-4 text-[10px] leading-5 text-[#85867e]">Фотографии опубликованы в профиле Topchist Detailing на Яндекс Исполнителях. Перед публикацией коммерческого сайта рекомендуем согласовать использование материалов с владельцем.</p>
+      <p class="mt-8 border-t border-[#dddddd] pt-4 text-[10px] leading-5 text-[#85867e]">Фотографии опубликованы в профиле Topchist Detailing на Яндекс Исполнителях. Перед публикацией коммерческого сайта рекомендуем согласовать использование материалов с владельцем.</p>
     </section>
 
     <section id="training" class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-24">
       <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
-          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Профессиональное обучение</p>
+          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#555555]">Профессиональное обучение</p>
           <h2 class="max-w-[420px] text-4xl font-medium leading-[1.02] tracking-[-0.065em] md:text-5xl">Знания, которые стоят за работой.</h2>
           <p class="mt-5 max-w-[360px] text-[13px] leading-6 text-[#707168]">Евгений Морозов, руководитель проекта TopChist, проходил профильное обучение по профессиональной чистке и уходу за текстилем.</p>
         </div>
 
-        <div class="border-t border-[#d9d8d1]">
-          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+        <div class="border-t border-[#dddddd]">
+          <article class="grid gap-2 border-b border-[#dddddd] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
             <span class="text-[11px] text-[#85867e]">Март 2018</span>
             <div>
               <h3 class="text-[16px] font-medium">Конференция «Академия клининга KIEHL»</h3>
               <p class="mt-2 text-[12px] leading-5 text-[#77786f]">«Новинки от компании KIEHL. Защита, пропитка текстильных изделий».</p>
             </div>
-            <span class="text-[10px] text-[#71804a]">KIEHL</span>
+            <span class="text-[10px] text-[#555555]">KIEHL</span>
           </article>
-          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+          <article class="grid gap-2 border-b border-[#dddddd] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
             <span class="text-[11px] text-[#85867e]">10 июня 2020</span>
             <div>
               <h3 class="text-[16px] font-medium">Основы профессиональной чистки ковровых покрытий</h3>
               <p class="mt-2 text-[12px] leading-5 text-[#77786f]">Семинар центра профессиональной подготовки специалистов по обслуживанию помещений.</p>
             </div>
-            <span class="text-[10px] text-[#71804a]">Taras Dudar</span>
+            <span class="text-[10px] text-[#555555]">Taras Dudar</span>
           </article>
-          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+          <article class="grid gap-2 border-b border-[#dddddd] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
             <span class="text-[11px] text-[#85867e]">10 августа 2020</span>
             <div>
               <h3 class="text-[16px] font-medium">Профессиональная чистка мягкой мебели и матрасов</h3>
               <p class="mt-2 text-[12px] leading-5 text-[#77786f]">Профильный семинар по чистке мягкой мебели и матрасов.</p>
             </div>
-            <span class="text-[10px] text-[#71804a]">Taras Dudar</span>
+            <span class="text-[10px] text-[#555555]">Taras Dudar</span>
           </article>
-          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+          <article class="grid gap-2 border-b border-[#dddddd] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
             <span class="text-[11px] text-[#85867e]">20 августа 2020</span>
             <div>
               <h3 class="text-[16px] font-medium">Нюансы удаления сложных пятен с текстильных покрытий</h3>
               <p class="mt-2 text-[12px] leading-5 text-[#77786f]">Семинар по работе со сложными загрязнениями текстильных покрытий.</p>
             </div>
-            <span class="text-[10px] text-[#71804a]">Taras Dudar</span>
+            <span class="text-[10px] text-[#555555]">Taras Dudar</span>
           </article>
           <p class="pt-4 text-[10px] leading-5 text-[#85867e]">Сведения приведены по предоставленным сертификатам. Сертификаты подтверждают участие в конференции и семинарах, а не государственную квалификацию.</p>
         </div>
       </div>
     </section>
 
-    <section id="reviews" class="border-y border-[#d9d8d1] bg-[#ebeae5]">
+    <section id="reviews" class="border-y border-[#dddddd] bg-[#eeeeee]">
       <div class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-20">
         <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div>
-            <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Отзывы клиентов</p>
+            <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#555555]">Отзывы клиентов</p>
             <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Мнение клиентов</h2>
           </div>
           <div class="md:text-right">
@@ -195,33 +195,33 @@ const steps = [
           </div>
         </div>
 
-        <article class="mt-9 max-w-[760px] border border-[#d2d1c9] bg-[#f4f3ef] p-6 md:p-8">
+        <article class="mt-9 max-w-[760px] border border-[#d5d5d5] bg-[#f7f7f7] p-6 md:p-8">
           <div class="flex items-start justify-between gap-4">
             <div>
               <p class="text-[15px] font-semibold">Наталья Чернышева</p>
               <p class="mt-1 text-[11px] text-[#85867e]">Знаток города 5 уровня</p>
             </div>
-            <span class="shrink-0 text-[13px] tracking-[0.1em] text-[#e2b51c]" aria-label="5 звёзд">★★★★★</span>
+            <span class="shrink-0 text-[13px] tracking-[0.1em] text-[#777777]" aria-label="5 звёзд">★★★★★</span>
           </div>
           <p class="mt-5 text-[14px] leading-7 text-[#45463f]">«Заказывала химчистку салона с разбором — случай был очень тяжёлый: в салоне скопились сильные и въевшиеся загрязнения, слой песка, а ещё остались масляные следы после неаккуратного ремонта. Честно говоря, не верила, что получится убрать всё без…»</p>
-          <div class="mt-6 flex items-center justify-between border-t border-[#deddd6] pt-4">
+          <div class="mt-6 flex items-center justify-between border-t border-[#e2e2e2] pt-4">
             <span class="text-[11px] text-[#85867e]">20 сентября · Яндекс Карты</span>
-            <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[11px] font-medium text-[#20211f] underline underline-offset-4 hover:text-[#71804a]">Открыть оригинал <ArrowUpRight :size="13" /></a>
+            <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[11px] font-medium text-[#20211f] underline underline-offset-4 hover:text-[#555555]">Открыть оригинал <ArrowUpRight :size="13" /></a>
           </div>
         </article>
 
-        <article class="mt-4 max-w-[760px] border border-[#d2d1c9] bg-[#f4f3ef] p-6 md:p-8">
+        <article class="mt-4 max-w-[760px] border border-[#d5d5d5] bg-[#f7f7f7] p-6 md:p-8">
           <div class="flex items-start justify-between gap-4">
             <div>
               <p class="text-[15px] font-semibold">Илья</p>
               <p class="mt-1 text-[11px] text-[#85867e]">Знаток города 4 уровня</p>
             </div>
-            <span class="shrink-0 text-[13px] tracking-[0.1em] text-[#e2b51c]" aria-label="5 звёзд">★★★★★</span>
+            <span class="shrink-0 text-[13px] tracking-[0.1em] text-[#777777]" aria-label="5 звёзд">★★★★★</span>
           </div>
           <p class="mt-5 text-[14px] leading-7 text-[#45463f]">«Привозил на химчистку ковролин салона олдскульного джипа. Пятнам много лет, салон светлый. Особенно иллюзий не питал, просто хотелось почище. Результат — мои рекомендации и благодарность. Чудеса бывают. Рекомендую на все 100% и место, и мастера Евгения. Удачи.»</p>
-          <div class="mt-6 flex items-center justify-between border-t border-[#deddd6] pt-4">
+          <div class="mt-6 flex items-center justify-between border-t border-[#e2e2e2] pt-4">
             <span class="text-[11px] text-[#85867e]">22 октября 2025 · Яндекс Карты</span>
-            <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[11px] font-medium text-[#20211f] underline underline-offset-4 hover:text-[#71804a]">Открыть оригинал <ArrowUpRight :size="13" /></a>
+            <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[11px] font-medium text-[#20211f] underline underline-offset-4 hover:text-[#555555]">Открыть оригинал <ArrowUpRight :size="13" /></a>
           </div>
         </article>
 
@@ -231,25 +231,25 @@ const steps = [
 
     <section id="about" class="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 lg:grid-cols-[0.8fr_1.2fr] lg:px-8 lg:py-24">
       <div>
-        <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Как проходит работа</p>
+        <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#555555]">Как проходит работа</p>
         <h2 class="max-w-[420px] text-4xl font-medium leading-[1.02] tracking-[-0.065em] md:text-5xl">Понятно — от первого звонка до готового автомобиля.</h2>
       </div>
-      <ol class="border-t border-[#d9d8d1]">
-        <li v-for="(step, index) in steps" :key="step" class="grid grid-cols-[42px_1fr] gap-4 border-b border-[#d9d8d1] py-5">
-          <span class="text-[11px] text-[#71804a]">0{{ index + 1 }}</span>
+      <ol class="border-t border-[#dddddd]">
+        <li v-for="(step, index) in steps" :key="step" class="grid grid-cols-[42px_1fr] gap-4 border-b border-[#dddddd] py-5">
+          <span class="text-[11px] text-[#555555]">0{{ index + 1 }}</span>
           <p class="max-w-[570px] text-[14px] leading-6 text-[#555650]">{{ step }}</p>
         </li>
       </ol>
     </section>
 
-    <section class="bg-[#20211f] text-[#f4f3ef]">
+    <section class="bg-[#20211f] text-[#f7f7f7]">
       <div class="mx-auto grid max-w-[1240px] gap-8 px-5 py-14 md:grid-cols-[1fr_auto] md:items-end lg:px-8 lg:py-16">
         <div>
-          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#b8c48e]">Topchist Detailing</p>
+          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#a3a3a3]">Topchist Detailing</p>
           <h2 class="max-w-[620px] text-4xl font-medium leading-[1.02] tracking-[-0.065em] md:text-5xl">Обсудим, что нужно вашему автомобилю?</h2>
           <p class="mt-5 max-w-[420px] text-[13px] leading-6 text-white/60">Позвоните мастеру и расскажите о задаче. При необходимости можно заранее отправить фотографии автомобиля.</p>
         </div>
-        <a href="tel:+79269099445" class="inline-flex items-center gap-3 bg-[#d6dfb4] px-6 py-4 text-[13px] font-medium text-[#20211f] transition hover:bg-white">
+        <a href="tel:+79269099445" class="inline-flex items-center gap-3 bg-[#f0f0f0] px-6 py-4 text-[13px] font-medium text-[#20211f] transition hover:bg-white">
           +7 926 909-94-45 <ArrowUpRight :size="15" />
         </a>
       </div>
