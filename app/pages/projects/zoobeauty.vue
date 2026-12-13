@@ -16,10 +16,10 @@ const services = [
 ]
 
 const photos = [
-  { src: 'https://avatars.mds.yandex.net/get-altay/16341471/2a0000019a58fba00d9308433e0eecadcd46/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
-  { src: 'https://avatars.mds.yandex.net/get-altay/16161139/2a0000019a58fdd868c597e74b889567fb78/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
-  { src: 'https://avatars.mds.yandex.net/get-altay/16480821/2a0000019a591dc540f36032cabfbfaf8d35/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
-  { src: 'https://avatars.mds.yandex.net/get-altay/15394162/2a0000019a587ad9f67b6aee01e33fd950c1/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
+  { src: 'https://avatars.mds.yandex.net/get-altay/16503558/2a0000019a58600bc6b3fadf8f88bd603791/XXXL', alt: 'Груминг-процедура в ZOO BEAUTY' },
+  { src: 'https://avatars.mds.yandex.net/get-altay/16318204/2a0000019a58fdcebd4d6a8b3cd0d351df06/XXXL', alt: 'Питомец после груминга в ZOO BEAUTY' },
+  { src: 'https://avatars.mds.yandex.net/get-altay/16136444/2a0000019a58fdd3233d80c7feec9d043b16/XXXL', alt: 'Работа мастера ZOO BEAUTY' },
+  { src: 'https://avatars.mds.yandex.net/get-altay/16413591/2a0000019a5879f1d9cbad965dad98c9c2ba/XXXL', alt: 'Питомец после ухода в ZOO BEAUTY' },
 ]
 
 const reviews = [
