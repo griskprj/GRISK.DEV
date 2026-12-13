@@ -32,7 +32,7 @@ const steps = [
         <a href="#" class="text-[20px] font-semibold tracking-[-0.07em]">topchist<span class="text-[#71804a]">.</span></a>
         <nav class="hidden items-center gap-8 text-[12px] text-[#555650] md:flex">
           <a href="#services" class="hover:text-[#20211f]">Услуги</a>
-          <a href="#works" class="hover:text-[#20211f]">Работы</a><a href="#reviews" class="hover:text-[#20211f]">Отзывы</a><a href="#about" class="hover:text-[#20211f]">О студии</a>
+          <a href="#works" class="hover:text-[#20211f]">Работы</a><a href="#training" class="hover:text-[#20211f]">Обучение</a><a href="#reviews" class="hover:text-[#20211f]">Отзывы</a><a href="#about" class="hover:text-[#20211f]">О студии</a>
           <a href="#contacts" class="hover:text-[#20211f]">Контакты</a>
         </nav>
         <a href="tel:+79269099445" class="inline-flex items-center gap-2 border border-[#20211f] px-4 py-3 text-[12px] font-medium transition hover:bg-[#20211f] hover:text-white">
@@ -134,6 +134,52 @@ const steps = [
         </article>
       </div>
       <p class="mt-8 border-t border-[#d9d8d1] pt-4 text-[10px] leading-5 text-[#85867e]">Фотографии опубликованы в профиле Topchist Detailing на Яндекс Исполнителях. Перед публикацией коммерческого сайта рекомендуем согласовать использование материалов с владельцем.</p>
+    </section>
+
+    <section id="training" class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-24">
+      <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+        <div>
+          <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Профессиональное обучение</p>
+          <h2 class="max-w-[420px] text-4xl font-medium leading-[1.02] tracking-[-0.065em] md:text-5xl">Знания, которые стоят за работой.</h2>
+          <p class="mt-5 max-w-[360px] text-[13px] leading-6 text-[#707168]">Евгений Морозов, руководитель проекта TopChist, проходил профильное обучение по профессиональной чистке и уходу за текстилем.</p>
+        </div>
+
+        <div class="border-t border-[#d9d8d1]">
+          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+            <span class="text-[11px] text-[#85867e]">Март 2018</span>
+            <div>
+              <h3 class="text-[16px] font-medium">Конференция «Академия клининга KIEHL»</h3>
+              <p class="mt-2 text-[12px] leading-5 text-[#77786f]">«Новинки от компании KIEHL. Защита, пропитка текстильных изделий».</p>
+            </div>
+            <span class="text-[10px] text-[#71804a]">KIEHL</span>
+          </article>
+          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+            <span class="text-[11px] text-[#85867e]">10 июня 2020</span>
+            <div>
+              <h3 class="text-[16px] font-medium">Основы профессиональной чистки ковровых покрытий</h3>
+              <p class="mt-2 text-[12px] leading-5 text-[#77786f]">Семинар центра профессиональной подготовки специалистов по обслуживанию помещений.</p>
+            </div>
+            <span class="text-[10px] text-[#71804a]">Taras Dudar</span>
+          </article>
+          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+            <span class="text-[11px] text-[#85867e]">10 августа 2020</span>
+            <div>
+              <h3 class="text-[16px] font-medium">Профессиональная чистка мягкой мебели и матрасов</h3>
+              <p class="mt-2 text-[12px] leading-5 text-[#77786f]">Профильный семинар по чистке мягкой мебели и матрасов.</p>
+            </div>
+            <span class="text-[10px] text-[#71804a]">Taras Dudar</span>
+          </article>
+          <article class="grid gap-2 border-b border-[#d9d8d1] py-5 sm:grid-cols-[100px_1fr_auto] sm:items-start sm:gap-5">
+            <span class="text-[11px] text-[#85867e]">20 августа 2020</span>
+            <div>
+              <h3 class="text-[16px] font-medium">Нюансы удаления сложных пятен с текстильных покрытий</h3>
+              <p class="mt-2 text-[12px] leading-5 text-[#77786f]">Семинар по работе со сложными загрязнениями текстильных покрытий.</p>
+            </div>
+            <span class="text-[10px] text-[#71804a]">Taras Dudar</span>
+          </article>
+          <p class="pt-4 text-[10px] leading-5 text-[#85867e]">Сведения приведены по предоставленным сертификатам. Сертификаты подтверждают участие в конференции и семинарах, а не государственную квалификацию.</p>
+        </div>
+      </div>
     </section>
 
     <section id="reviews" class="border-y border-[#d9d8d1] bg-[#ebeae5]">
