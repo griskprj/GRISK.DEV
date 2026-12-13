@@ -75,6 +75,14 @@ const projects = [
     label: 'Концепт сайта',
     href: '/projects/topchist',
   },
+  {
+    number: '07',
+    category: 'WEB DESIGN / DEVELOPMENT',
+    title: 'ZOO BEAUTY',
+    description: 'Концепция сайта для груминг-салона собак и кошек в Москве.',
+    label: 'Концепт сайта',
+    href: '/projects/zoobeauty',
+  },
 ]
 </script>
 
@@ -195,6 +203,11 @@ const projects = [
           >
             <div class="relative aspect-[2.15/1] overflow-hidden bg-[#101014]">
               <img v-if="project.image" :src="project.image" :alt="project.title" class="block h-full w-full transition-transform duration-500 group-hover:scale-[1.015]" :class="index === 0 ? 'object-cover object-top' : 'object-contain p-3'" />
+              <div v-else-if="project.title === 'ZOO BEAUTY'" class="absolute inset-0 overflow-hidden bg-[#f8e4ed] transition-transform duration-500 group-hover:scale-[1.015]">
+                <span class="absolute -right-5 -top-10 text-[clamp(8rem,22vw,17rem)] font-black leading-none tracking-[-0.12em] text-[#eaa6c4]/35">Z</span>
+                <span class="absolute bottom-8 left-8 text-[clamp(2.2rem,6vw,5rem)] font-black leading-none tracking-[-0.09em] text-[#21171d]">ZOO <span class="text-[#d83d82]">BEAUTY.</span></span>
+                <span class="absolute left-9 top-8 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8e4264]">Grooming studio · Moscow</span>
+              </div>
               <div v-else class="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_45%,rgba(215,75,43,0.28),transparent_42%),linear-gradient(135deg,#242629,#101113)] transition-transform duration-500 group-hover:scale-[1.015]">
                 <span class="absolute right-8 top-1/2 -translate-y-1/2 text-[clamp(5rem,16vw,13rem)] font-black leading-none tracking-[-0.12em] text-white/[0.08]">27</span>
                 <span class="absolute bottom-8 left-8 text-[clamp(2rem,5vw,4.5rem)] font-semibold leading-none tracking-[-0.09em] text-white">GARAGE <span class="text-[#ef684b]">27.</span></span>
