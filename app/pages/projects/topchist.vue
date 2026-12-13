@@ -138,51 +138,33 @@ const steps = [
 
     <section id="reviews" class="border-y border-[#d9d8d1] bg-[#ebeae5]">
       <div class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-20">
-        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div>
             <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Отзывы клиентов</p>
-            <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Говорят клиенты</h2>
+            <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Мнение клиентов</h2>
           </div>
-          <div class="flex items-end gap-3">
-            <span class="text-5xl font-medium leading-none tracking-[-0.07em]">5,0</span>
-            <div class="pb-1">
-              <div class="text-[15px] tracking-[0.12em] text-[#71804a]">★★★★★</div>
-              <p class="text-[10px] text-[#77786f]">53 оценки на Яндекс Картах</p>
-            </div>
+          <div class="md:text-right">
+            <p class="text-3xl font-medium leading-none tracking-[-0.06em]">51 отзыв</p>
+            <p class="mt-2 text-[11px] text-[#77786f]">Яндекс Карты</p>
           </div>
         </div>
 
-        <div class="mt-10 grid gap-px border border-[#d2d1c9] bg-[#d2d1c9] md:grid-cols-3">
-          <article class="flex min-h-[245px] flex-col bg-[#f4f3ef] p-6 md:p-7">
-            <span class="text-[13px] tracking-[0.12em] text-[#71804a]">★★★★★</span>
-            <blockquote class="mt-6 text-[15px] leading-7 text-[#45463f]">«Результат превзошёл ожидания — ни грязи, ни следов масла, ни неприятного запаха. Салон выглядит как новый».</blockquote>
-            <div class="mt-auto border-t border-[#deddd6] pt-4">
-              <p class="text-[12px] font-medium">Наталья Чернышева</p>
-              <p class="mt-1 text-[10px] text-[#85867e]">Яндекс Карты · 20 сентября</p>
+        <article class="mt-9 max-w-[760px] border border-[#d2d1c9] bg-[#f4f3ef] p-6 md:p-8">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <p class="text-[15px] font-semibold">Наталья Чернышева</p>
+              <p class="mt-1 text-[11px] text-[#85867e]">Знаток города 5 уровня</p>
             </div>
-          </article>
-          <article class="flex min-h-[245px] flex-col bg-[#f4f3ef] p-6 md:p-7">
-            <span class="text-[13px] tracking-[0.12em] text-[#71804a]">★★★★★</span>
-            <blockquote class="mt-6 text-[15px] leading-7 text-[#45463f]">«Салон стал выглядеть как новый, все загрязнения исчезли. Очень доволен качеством работы».</blockquote>
-            <div class="mt-auto border-t border-[#deddd6] pt-4">
-              <p class="text-[12px] font-medium">Олег Миронов</p>
-              <p class="mt-1 text-[10px] text-[#85867e]">Яндекс Карты · 22 августа</p>
-            </div>
-          </article>
-          <article class="flex min-h-[245px] flex-col bg-[#f4f3ef] p-6 md:p-7">
-            <span class="text-[13px] tracking-[0.12em] text-[#71804a]">★★★★★</span>
-            <blockquote class="mt-6 text-[15px] leading-7 text-[#45463f]">«Все сделано на высоком уровне: в салоне теперь сухо и чисто. Работа выполнена качественно».</blockquote>
-            <div class="mt-auto border-t border-[#deddd6] pt-4">
-              <p class="text-[12px] font-medium">Николай Ле</p>
-              <p class="mt-1 text-[10px] text-[#85867e]">Яндекс Карты · 21 июля 2025</p>
-            </div>
-          </article>
-        </div>
+            <span class="shrink-0 text-[13px] tracking-[0.1em] text-[#e2b51c]" aria-label="5 звёзд">★★★★★</span>
+          </div>
+          <p class="mt-5 text-[14px] leading-7 text-[#45463f]">«Заказывала химчистку салона с разбором — случай был очень тяжёлый: в салоне скопились сильные и въевшиеся загрязнения, слой песка, а ещё остались масляные следы после неаккуратного ремонта. Честно говоря, не верила, что получится убрать всё без…»</p>
+          <div class="mt-6 flex items-center justify-between border-t border-[#deddd6] pt-4">
+            <span class="text-[11px] text-[#85867e]">20 сентября · Яндекс Карты</span>
+            <a href="https://yandex.com/maps/org/topchist_deteyling/11824109301/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[11px] font-medium text-[#20211f] underline underline-offset-4 hover:text-[#71804a]">Открыть оригинал <ArrowUpRight :size="13" /></a>
+          </div>
+        </article>
 
-        <div class="mt-6 flex flex-col gap-3 border-t border-[#d2d1c9] pt-5 sm:flex-row sm:items-center sm:justify-between">
-          <p class="max-w-[520px] text-[10px] leading-5 text-[#85867e]">Короткие фрагменты опубликованных отзывов. Рейтинг и количество оценок могут меняться.</p>
-          <a href="https://yandex.com/maps/org/topchist_detailing/11824109301/reviews/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[12px] text-[#20211f] underline underline-offset-4 hover:text-[#71804a]">Читать все отзывы на Яндекс Картах <ArrowUpRight :size="13" /></a>
-        </div>
+        <p class="mt-5 max-w-[700px] text-[10px] leading-5 text-[#85867e]">Показан один отзыв, текст которого сверён со скриншотом. Количество — 51 отзыв по предоставленному скриншоту; данные могут обновляться на Яндекс Картах.</p>
       </div>
     </section>
 
