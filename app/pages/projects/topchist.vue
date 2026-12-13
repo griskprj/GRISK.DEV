@@ -7,30 +7,14 @@ useSeoMeta({
 })
 
 const services = [
-  {
-    number: '01',
-    title: 'Химчистка салона',
-    description: 'Комплексная очистка салона, включая сиденья, ковровое покрытие, потолок, дверные карты и пластиковые элементы.',
-    note: 'От 8–10 часов на комплексную работу',
-  },
-  {
-    number: '02',
-    title: 'Полировка кузова',
-    description: 'Абразивная и восстановительная полировка кузова, отдельных элементов и фар.',
-    note: 'Объём работ зависит от состояния покрытия',
-  },
-  {
-    number: '03',
-    title: 'Защитные покрытия',
-    description: 'Нанесение воска, керамики и жидкого стекла для дополнительной защиты кузова.',
-    note: 'Состав работ согласуется отдельно',
-  },
-  {
-    number: '04',
-    title: 'Предпродажная подготовка',
-    description: 'Уход за салоном и кузовом перед продажей автомобиля.',
-    note: 'Подбор работ под состояние автомобиля',
-  },
+  { number: '01', title: 'Автохимчистка', description: 'Комплексная химчистка салона автомобиля.', price: '14 990 ₽', category: 'Салон' },
+  { number: '02', title: 'Полировка детали автомобиля', description: 'Локальная полировка отдельного элемента кузова.', price: '1 990 ₽', category: 'Кузов' },
+  { number: '03', title: 'Удаление запахов', description: 'Обработка салона для устранения неприятных запахов.', price: '5 000 ₽', category: 'Салон' },
+  { number: '04', title: 'Химчистка кожаных сидений', description: 'Очистка и уход за кожаной обивкой сидений.', price: '4 990 ₽', category: 'Салон' },
+  { number: '05', title: 'Химчистка салона авто', description: 'Комплексная химчистка интерьера автомобиля.', price: '14 990 ₽', category: 'Салон' },
+  { number: '06', title: 'Полировка кузова', description: 'Полировка кузова автомобиля.', price: '15 990 ₽', category: 'Кузов' },
+  { number: '07', title: 'Детейлинг автомобиля', description: 'Комплексный уход за автомобилем.', price: '9 990 ₽', category: 'Комплекс' },
+  { number: '08', title: 'Антидождь', description: 'Обработка стёкол составом «антидождь».', price: '2 000 ₽', category: 'Защита' },
 ]
 
 const steps = [
@@ -82,23 +66,38 @@ const steps = [
 
     <section id="services" class="border-y border-[#d9d8d1] bg-[#ebeae5]">
       <div class="mx-auto max-w-[1240px] px-5 py-16 lg:px-8 lg:py-20">
-        <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div>
-            <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Услуги</p>
-            <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Что можно сделать</h2>
+            <p class="mb-4 text-[11px] uppercase tracking-[0.16em] text-[#71804a]">Услуги и стоимость</p>
+            <h2 class="text-4xl font-medium tracking-[-0.065em] md:text-5xl">Выберите нужный уход</h2>
           </div>
-          <p class="max-w-[360px] text-[13px] leading-6 text-[#707168]">Перечень основных направлений. Точный состав и стоимость работ определяются после обсуждения состояния автомобиля.</p>
+          <p class="max-w-[360px] text-[13px] leading-6 text-[#707168]">Цены указаны по прайсу студии. Итоговую стоимость и объём работ лучше уточнить перед визитом.</p>
         </div>
-        <div class="border-t border-[#c9c8c0]">
-          <article v-for="service in services" :key="service.number" class="grid gap-3 border-b border-[#c9c8c0] py-6 md:grid-cols-[70px_0.8fr_1.2fr] md:items-start md:gap-6">
-            <span class="pt-1 text-[11px] text-[#85867e]">{{ service.number }}</span>
-            <h3 class="text-[20px] font-medium tracking-[-0.04em]">{{ service.title }}</h3>
-            <div class="max-w-[560px]">
-              <p class="text-[13px] leading-6 text-[#66675f]">{{ service.description }}</p>
-              <p class="mt-2 text-[11px] text-[#85867e]">{{ service.note }}</p>
+
+        <div class="mb-6 flex flex-wrap gap-2 text-[11px]">
+          <span class="border border-[#c9c8c0] bg-[#f4f3ef] px-3 py-2 text-[#555650]">Все услуги · 08</span>
+          <span class="border border-[#c9c8c0] px-3 py-2 text-[#77786f]">Салон</span>
+          <span class="border border-[#c9c8c0] px-3 py-2 text-[#77786f]">Кузов</span>
+          <span class="border border-[#c9c8c0] px-3 py-2 text-[#77786f]">Защита</span>
+        </div>
+
+        <div class="grid gap-px border border-[#d2d1c9] bg-[#d2d1c9] sm:grid-cols-2 lg:grid-cols-4">
+          <article v-for="service in services" :key="service.number" class="group flex min-h-[245px] flex-col bg-[#f4f3ef] p-5 transition-colors hover:bg-white md:p-6">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] tracking-[0.12em] text-[#85867e]">{{ service.number }}</span>
+              <span class="text-[10px] text-[#71804a]">{{ service.category }}</span>
+            </div>
+            <div class="mt-10">
+              <h3 class="max-w-[230px] text-[19px] font-medium leading-[1.12] tracking-[-0.045em]">{{ service.title }}</h3>
+              <p class="mt-3 min-h-[54px] text-[12px] leading-5 text-[#77786f]">{{ service.description }}</p>
+            </div>
+            <div class="mt-auto flex items-end justify-between gap-3 border-t border-[#deddd6] pt-4">
+              <span class="text-[17px] font-semibold tracking-[-0.04em]">{{ service.price }}</span>
+              <a href="#contacts" :aria-label="'Уточнить стоимость услуги: ' + service.title" class="grid size-8 place-items-center rounded-full border border-[#c9c8c0] text-[#555650] transition group-hover:border-[#71804a] group-hover:bg-[#71804a] group-hover:text-white"><ArrowUpRight :size="15" /></a>
             </div>
           </article>
         </div>
+        <p class="mt-4 text-[10px] leading-5 text-[#85867e]">Информация и цены перенесены из публичного каталога студии. Условия и актуальность прайса необходимо подтвердить у Topchist.</p>
       </div>
     </section>
 
