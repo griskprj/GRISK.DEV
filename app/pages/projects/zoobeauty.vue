@@ -16,7 +16,6 @@ const services = [
 ]
 
 const photos = [
-  { src: 'https://avatars.mds.yandex.net/get-altay/16341471/2a0000019a58fba00d9308433e0eecadcd46/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
   { src: 'https://avatars.mds.yandex.net/get-altay/16161139/2a0000019a58fdd868c597e74b889567fb78/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
   { src: 'https://avatars.mds.yandex.net/get-altay/16480821/2a0000019a591dc540f36032cabfbfaf8d35/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
   { src: 'https://avatars.mds.yandex.net/get-altay/15394162/2a0000019a587ad9f67b6aee01e33fd950c1/XXXL', alt: 'Фотография из галереи ZOO BEAUTY' },
