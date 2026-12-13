@@ -35,7 +35,7 @@ const steps = [
           <a href="#works" class="hover:text-[#20211f]">Работы</a><a href="#training" class="hover:text-[#20211f]">Обучение</a><a href="#reviews" class="hover:text-[#20211f]">Отзывы</a><a href="#about" class="hover:text-[#20211f]">О студии</a>
           <a href="#contacts" class="hover:text-[#20211f]">Контакты</a>
         </nav>
-        <a href="tel:+79269099445" class="inline-flex items-center gap-2 border border-[#20211f] px-4 py-3 text-[12px] font-medium transition hover:bg-[#20211f] hover:text-white">
+        <a href="tel:+79269099445" class="inline-flex items-center gap-2 border border-[#20211f] bg-white px-4 py-3 text-[12px] font-medium text-[#20211f] transition hover:bg-[#eeeeee]" style="color: #20211f !important;">
           Позвонить <Phone :size="13" />
         </a>
       </div>
@@ -47,8 +47,8 @@ const steps = [
         <h1 class="max-w-[620px] text-[clamp(2.8rem,5.6vw,5.6rem)] font-medium leading-[0.98] tracking-[-0.075em]">Уход за автомобилем. Без лишнего.</h1>
         <p class="mt-7 max-w-[470px] text-[15px] leading-7 text-[#66675f]">Химчистка салона, полировка кузова и подготовка автомобиля к продаже. Сначала обсуждаем задачу и состояние машины, затем согласуем работы.</p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#services" class="inline-flex items-center gap-3 bg-[#222222] px-5 py-4 text-[12px] font-medium text-white transition hover:bg-black">Посмотреть услуги <ArrowUpRight :size="15" /></a>
-          <a href="#contacts" class="inline-flex items-center gap-3 border border-[#c8c8c8] px-5 py-4 text-[12px] font-medium transition hover:border-[#20211f]">Контакты</a>
+          <a href="#services" class="inline-flex items-center gap-3 border border-[#222222] bg-[#eeeeee] px-5 py-4 text-[12px] font-medium text-[#20211f] transition hover:bg-white" style="color: #20211f !important;">Посмотреть услуги <ArrowUpRight :size="15" /></a>
+          <a href="#contacts" class="inline-flex items-center gap-3 border border-[#c8c8c8] bg-white px-5 py-4 text-[12px] font-medium text-[#20211f] transition hover:border-[#20211f]" style="color: #20211f !important;">Контакты</a>
         </div>
         <div class="mt-12 border-t border-[#dddddd] pt-5 text-[12px] text-[#77786f]">
           Сигнальный проезд, 18 · Москва
@@ -93,7 +93,7 @@ const steps = [
             </div>
             <div class="mt-auto flex items-end justify-between gap-3 border-t border-[#e2e2e2] pt-4">
               <span class="text-[17px] font-semibold tracking-[-0.04em]">{{ service.price }}</span>
-              <a href="#contacts" :aria-label="'Уточнить стоимость услуги: ' + service.title" class="grid size-8 place-items-center rounded-full border border-[#c8c8c8] text-[#555650] transition group-hover:border-[#555555] group-hover:bg-[#555555] group-hover:text-white"><ArrowUpRight :size="15" /></a>
+              <a href="#contacts" :aria-label="'Уточнить стоимость услуги: ' + service.title" class="grid size-8 place-items-center rounded-full border border-[#c8c8c8] bg-white text-[#20211f] transition group-hover:border-[#888888] group-hover:bg-[#eeeeee]" style="color: #20211f !important;"><ArrowUpRight :size="15" /></a>
             </div>
           </article>
         </div>
@@ -249,7 +249,7 @@ const steps = [
           <h2 class="max-w-[620px] text-4xl font-medium leading-[1.02] tracking-[-0.065em] md:text-5xl">Обсудим, что нужно вашему автомобилю?</h2>
           <p class="mt-5 max-w-[420px] text-[13px] leading-6 text-white/60">Позвоните мастеру и расскажите о задаче. При необходимости можно заранее отправить фотографии автомобиля.</p>
         </div>
-        <a href="tel:+79269099445" class="inline-flex items-center gap-3 bg-[#f0f0f0] px-6 py-4 text-[13px] font-medium text-[#20211f] transition hover:bg-white">
+        <a href="tel:+79269099445" class="inline-flex items-center gap-3 border border-white/40 bg-white px-6 py-4 text-[13px] font-medium text-[#20211f] transition hover:bg-[#eeeeee]" style="color: #20211f !important;">
           +7 926 909-94-45 <ArrowUpRight :size="15" />
         </a>
       </div>
